@@ -1,7 +1,56 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T07:10:17.413Z",
+  "updatedAt": "2026-11-30T07:59:56.902Z",
   "daily": [
+    {
+      "kind": "daily",
+      "criteriaVersion": "ecology-topic-v1",
+      "searchText": "Shifts in microbial community traits enhance temperature sensitivity of soil organic carbon decomposition in the rhizosphere relative to bulk soil in alpine forests 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Climate change Soil ecology Modeling and AI decomposition soil carbon soil organic carbon Climate warming drives vole population collapse by amplifying flea infestation and its physiological costs 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Ecosystem monitoring Multi-omics and health Phosphorylation of HSFA6b by SnRK2.2 and SnRK2.3 promotes ABA ‐mediated drought tolerance in Arabidopsis 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change drought The PIF4 ‐ BBX17 ‐ FBA8 module integrates light quality and cold signaling to enhance tomato chilling tolerance via sugar accumulation 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Winter climate instability exposes Arctic seeds to lethal freezing: Species‐specific thresholds and collapsing thermal safety margins 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change litter",
+      "reportId": "2026-11-30",
+      "date": "2026-11-30",
+      "period": {
+        "from": "2026-11-01",
+        "to": "2026-11-30"
+      },
+      "generatedAt": "2026-11-30T07:59:13.514Z",
+      "paperCount": 5,
+      "title": "生态学高价值论文日报 · 2026-11-30",
+      "path": "daily/2026-11-30.json",
+      "journals": [
+        "Functional Ecology",
+        "New Phytologist",
+        "Journal of Ecology"
+      ],
+      "keywords": [
+        "Carbon cycling",
+        "Climate change",
+        "Soil ecology",
+        "Modeling and AI",
+        "decomposition",
+        "soil carbon",
+        "soil organic carbon",
+        "Ecosystem monitoring",
+        "Multi-omics and health",
+        "drought",
+        "litter"
+      ],
+      "paperDois": [
+        "10.1111/1365-2435.70511",
+        "10.1111/1365-2435.70502",
+        "10.1111/nph.71790",
+        "10.1111/nph.71753",
+        "10.1111/1365-2745.70512"
+      ],
+      "warnings": [
+        "Nature Communications 检索达到页数上限，覆盖不完整",
+        "公开摘要页 10.1073/pnas.2526434123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aei2154 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/science.adu9593 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2616772123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aee6210 失败：HTTP 403 Forbidden",
+        "模型不可用：采用规则评分，摘要解读与深读未完成"
+      ]
+    },
     {
       "kind": "daily",
       "criteriaVersion": "ecology-topic-v1",
@@ -3292,6 +3341,71 @@
     {
       "kind": "weekly",
       "criteriaVersion": "ecology-topic-v1",
+      "searchText": "Vegetation succession redirects microbial carbon metabolism via conserved core CAZyme gene families to enhance soil carbon molecular complexity 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Restoration and management Multi-omics and health decomposition soil carbon soil organic carbon carbon sequestration necromass Shifts in microbial community traits enhance temperature sensitivity of soil organic carbon decomposition in the rhizosphere relative to bulk soil in alpine forests 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Climate change Soil ecology Modeling and AI decomposition soil carbon soil organic carbon A precipitation threshold delineates contrasting controls on global soil pH under nitrogen fertilization 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Ecosystem monitoring Modeling and AI Restoration and management precipitation soil pH nitrogen fertilization soil acidification Climate warming drives vole population collapse by amplifying flea infestation and its physiological costs 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Ecosystem monitoring Multi-omics and health MdEF ‐Tu‐associated translational reprogramming modulates apple disease resistance through the MdGAPC2 –autophagy pathway 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 elongation factor Tu translational reprogramming Valsa mali autophagy ribosomal proteins plant-pathogen interaction polysome profiling translatome Disturbances and climate drive tree elevational shifts 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change drought natural disturbance drought frequency fire insect outbreaks plant disease species redistribution Tree species diversity and three-dimensional canopy structure jointly shape soil bacterial and fungal diversity in mangroves 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Plant-soil interactions Soil ecology Biodiversity Restoration and management mangroves tree species diversity canopy structure Mild spring frost compromise subsequent dehydration tolerance in more tolerant subtropical forestry species 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change drought spring frost autumn drought dehydration tolerance stem water potential stomatal closure non-structural carbohydrates",
+      "reportId": "2026-W48",
+      "date": "2026-11-30",
+      "period": {
+        "from": "2026-11-23",
+        "to": "2026-11-29"
+      },
+      "generatedAt": "2026-11-30T07:59:33.840Z",
+      "paperCount": 8,
+      "title": "生态学高价值论文周报 · 2026-11-23 至 2026-11-29",
+      "path": "weekly/2026-W48.json",
+      "journals": [
+        "Functional Ecology",
+        "Science Advances",
+        "New Phytologist",
+        "Nature",
+        "Journal of Plant Ecology"
+      ],
+      "keywords": [
+        "Carbon cycling",
+        "Restoration and management",
+        "Multi-omics and health",
+        "decomposition",
+        "soil carbon",
+        "soil organic carbon",
+        "carbon sequestration",
+        "necromass",
+        "Climate change",
+        "Soil ecology",
+        "Modeling and AI",
+        "Ecosystem monitoring",
+        "precipitation",
+        "soil pH",
+        "nitrogen fertilization",
+        "soil acidification",
+        "elongation factor Tu",
+        "translational reprogramming",
+        "Valsa mali",
+        "autophagy"
+      ],
+      "paperDois": [
+        "10.1111/1365-2435.70509",
+        "10.1111/1365-2435.70511",
+        "10.1126/sciadv.aei2154",
+        "10.1111/1365-2435.70502",
+        "10.1111/nph.71776",
+        "10.1038/s41586-026-11354-1",
+        "10.1093/jpe/rtag285",
+        "10.1093/jpe/rtag280"
+      ],
+      "warnings": [
+        "公开摘要页 10.1126/sciadv.aei2154 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2607492123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2635426123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aef3864 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2623502123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2617419123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aej1916 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/science.aei6252 失败：HTTP 403 Forbidden",
+        "模型不可用：采用规则评分，摘要解读与深读未完成"
+      ]
+    },
+    {
+      "kind": "weekly",
+      "criteriaVersion": "ecology-topic-v1",
       "searchText": "Long‐term drought, warming and elevated CO 2 reshape grassland functional structure through environmental filtering and trait plasticity 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Biodiversity drought long-term drought warming elevated CO2 environmental filtering trait plasticity GmSUT4 ‐ GmCyt b5‐2 complex regulates sucrose transport and root pH homeostasis, conferring saline–alkaline tolerance in soybean 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 sucrose transport soybean H+-ATPase proton efflux root acidification reactive oxygen species root volume overexpression Strain level variation in pathogenic invaders alters rhizosphere communities 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 strain-level diversity rhizosphere microbiome Ralstonia solanacearum plant microbiome intraspecific trait variation community assembly deterministic assembly pathogenic bacteria Lanosterol is the biosynthetic precursor of solanoeclepins, root‐secreted hatching factors for potato cyst nematodes 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 lanosterol triterpenoid biosynthesis potato cyst nematode lanosterol synthase deuterium labeling plant-nematode interaction nematode control metabolic engineering Niche constraints drive differences between mycorrhizal fungal guilds in future range shifts 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Carbon cycling Plant-soil interactions Biodiversity Modeling and AI soil organic carbon mycorrhizal fungi arbuscular mycorrhizal fungi ectomycorrhizal fungi Microbial network-mediated nitrogen availability improves grassland productivity under seasonal rest from grazing 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Soil ecology Restoration and management grazing management nitrogen addition soil nitrogen availability microbial networks soil enzyme activity Greenhouse gas responses to coastal wetland land use change vary by ecosystem and conversion pathway 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Carbon cycling Climate change Restoration and management soil carbon Coastal wetland ecosystem dynamics Peatlands and Wetlands Ecology Soil Carbon and Nitrogen Dynamics The chloroplast CLP chaperone–protease system controls the steady‐state abundance of the singlet oxygen sensors EXCUTER 1 and 2 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 protein degradation protein half-life chloroplast biogenesis Arabidopsis thaliana chloroplast proteome Photosynthetic Processes and Mechanisms Heat shock proteins research Plant Stress Responses and Tolerance",
       "reportId": "2026-W47",
       "date": "2026-11-23",
@@ -3905,24 +4019,22 @@
       "kind": "monthly",
       "status": "provisional",
       "criteriaVersion": "ecology-topic-v1",
-      "searchText": "Nitrogen transfer contributes to synergistic effects during mixed litter decomposition in a subtropical forest 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Soil ecology Modeling and AI litter decomposition litter decomposition nitrogen transfer non-additive effects synergistic effect Fern-dominated understory-mediated microbial carbon flow channel driving residue carbon accumulation: evidence from a subtropical degraded forest restoration sequence 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Plant-soil interactions Modeling and AI Restoration and management litter soil carbon soil organic carbon carbon sequestration Deadwood Mitigates Declines in Soil Food‐Web Energy Fluxes in Canopy Gaps 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Plant-soil interactions Biodiversity Restoration and management deadwood dead wood canopy gaps soil food webs energy flux Herbivore versus detritivore effect on decomposition through leaf conversion into faeces 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 litter decomposition soil organic matter leaf litter decomposition leaf senescence green leaves caterpillars millipedes Plant‐ and Microbial‐Derived Soil Organic Carbon: Global Patterns and Divergent Climatic Associations 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Ecosystem monitoring Modeling and AI soil organic carbon necromass microbial necromass carbon plant-derived carbon carbon pools Divergent Patterns of Interactions Between Dissolved Organic Matter and Microbial Communities in Mangroves and Salt Marshes 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Soil ecology decay soil organic carbon dissolved organic matter microbial communities mangroves salt marshes Leaf hydraulic and photosynthetic traits mediate forest-scale resource use efficiencies across the continental United States 贴近分解/森林土壤碳主线；包含干旱或水分变化信号。 Climate change Modeling and AI carbon cycling drought precipitation water stress moisture leaf traits Beyond the safety thresholds: Contrasting drought responses in Mediterranean seeders and resprouters revealed by hydraulic and leaf turgor safety margins 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Modeling and AI Restoration and management drought precipitation drought mortality hydraulic safety margin drought tolerance Duality of root‐dominated net soil organic carbon gain and mycelium‐mediated carbon loss in hyper‐arid afforestation 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Climate change Ecosystem monitoring Restoration and management soil organic carbon mineral-associated root-derived carbon dryland afforestation Bison grazing and prairie fire shape soil microbial community diversity and assembly 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Soil ecology Biodiversity Multi-omics and health precipitation bison grazing prairie fires soil microbial communities",
+      "searchText": "Nitrogen transfer contributes to synergistic effects during mixed litter decomposition in a subtropical forest 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Soil ecology Modeling and AI litter decomposition litter decomposition nitrogen transfer non-additive effects synergistic effect Vegetation succession redirects microbial carbon metabolism via conserved core CAZyme gene families to enhance soil carbon molecular complexity 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Restoration and management Multi-omics and health decomposition soil carbon soil organic carbon carbon sequestration necromass Fern-dominated understory-mediated microbial carbon flow channel driving residue carbon accumulation: evidence from a subtropical degraded forest restoration sequence 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Plant-soil interactions Modeling and AI Restoration and management litter soil carbon soil organic carbon carbon sequestration Enhanced Rock Weathering and Organic Inputs: Coupled Controls on Soil Carbon Storage 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling decomposition soil carbon mineral-associated enhanced rock weathering soil organic carbon dissolved inorganic carbon soil carbon sequestration Deadwood Mitigates Declines in Soil Food‐Web Energy Fluxes in Canopy Gaps 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Plant-soil interactions Biodiversity Restoration and management deadwood dead wood canopy gaps soil food webs energy flux Coastal Wetland Restoration and Greenhouse Gas Pathways: A Global Meta‐Analysis 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Climate change Plant-soil interactions Ecosystem monitoring Restoration and management soil carbon carbon cycle coastal wetland restoration Shifts in microbial community traits enhance temperature sensitivity of soil organic carbon decomposition in the rhizosphere relative to bulk soil in alpine forests 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Climate change Soil ecology Modeling and AI decomposition soil carbon soil organic carbon Herbivore versus detritivore effect on decomposition through leaf conversion into faeces 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 litter decomposition soil organic matter leaf litter decomposition leaf senescence green leaves caterpillars millipedes Beyond the safety thresholds: Contrasting drought responses in Mediterranean seeders and resprouters revealed by hydraulic and leaf turgor safety margins 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Modeling and AI Restoration and management drought precipitation drought mortality hydraulic safety margin drought tolerance Warming decreases and dominant species removal increases subdominant plant biomass consistently across a growing season 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Carbon cycling Climate change carbon cycle global warming plant biomass growing season dynamics species interactions meadows carbon cycling",
       "reportId": "2026-11",
-      "date": "2026-11-23",
+      "date": "2026-11-30",
       "period": {
         "from": "2026-11-01",
-        "to": "2026-11-23"
+        "to": "2026-11-30"
       },
-      "generatedAt": "2026-11-23T07:27:55.565Z",
+      "generatedAt": "2026-11-30T07:59:56.902Z",
       "paperCount": 10,
       "title": "生态论文雷达月度精选 · 2026-11",
       "path": "monthly/2026-11.json",
       "journals": [
         "Journal of Plant Ecology",
-        "Global Change Biology",
         "Functional Ecology",
-        "Proceedings of the National Academy of Sciences",
+        "Global Change Biology",
         "Journal of Ecology",
-        "New Phytologist",
         "Ecology"
       ],
       "keywords": [
@@ -3935,33 +4047,34 @@
         "non-additive effects",
         "synergistic effect",
         "Carbon cycling",
-        "Plant-soil interactions",
         "Restoration and management",
+        "Multi-omics and health",
         "soil carbon",
         "soil organic carbon",
         "carbon sequestration",
-        "Biodiversity",
-        "deadwood",
-        "dead wood",
-        "canopy gaps",
-        "soil food webs",
-        "energy flux"
+        "necromass",
+        "Plant-soil interactions",
+        "mineral-associated",
+        "enhanced rock weathering",
+        "dissolved inorganic carbon",
+        "soil carbon sequestration"
       ],
       "paperDois": [
         "10.1093/jpe/rtag260",
+        "10.1111/1365-2435.70509",
         "10.1093/jpe/rtag274",
+        "10.1111/gcb.71210",
         "10.1111/gcb.71197",
+        "10.1111/gcb.71205",
+        "10.1111/1365-2435.70511",
         "10.1111/1365-2435.70478",
-        "10.1111/gcb.71174",
-        "10.1111/gcb.71190",
-        "10.1073/pnas.2526434123",
         "10.1111/1365-2745.70482",
-        "10.1111/nph.71737",
-        "10.1002/ecy.70558"
+        "10.1002/ecy.70640"
       ],
       "warnings": [
         "Nature Communications 检索达到页数上限，覆盖不完整",
         "公开摘要页 10.1073/pnas.2526434123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aei2154 失败：HTTP 403 Forbidden",
         "公开摘要页 10.1126/science.adu9593 失败：HTTP 403 Forbidden",
         "公开摘要页 10.1073/pnas.2616772123 失败：HTTP 403 Forbidden",
         "公开摘要页 10.1126/sciadv.aee6210 失败：HTTP 403 Forbidden",
