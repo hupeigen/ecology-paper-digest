@@ -1,13 +1,13 @@
 {
   "version": 2,
   "criteriaVersion": "ecology-topic-v1",
-  "status": "provisional",
+  "status": "archived",
   "monthlySynthesis": {
     "themes": [
-      "Carbon cycling（本期入选6篇，不代表热点增长）",
+      "Carbon cycling（本期入选7篇，不代表热点增长）",
+      "soil carbon（本期入选6篇，不代表热点增长）",
       "decomposition（本期入选5篇，不代表热点增长）",
       "Restoration and management（本期入选5篇，不代表热点增长）",
-      "soil carbon（本期入选5篇，不代表热点增长）",
       "Modeling and AI（本期入选4篇，不代表热点增长）",
       "soil organic carbon（本期入选4篇，不代表热点增长）"
     ],
@@ -19,17 +19,145 @@
   },
   "kind": "monthly",
   "reportId": "2026-11",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "period": {
     "from": "2026-11-01",
     "to": "2026-11-30"
   },
-  "generatedAt": "2026-11-30T07:59:56.902Z",
+  "generatedAt": "2026-12-01T15:57:33.209Z",
   "selectionTitle": "生态论文雷达月度精选 · 2026-11",
   "paperCount": 10,
   "papers": [
     {
       "rank": 1,
+      "criteriaVersion": "ecology-topic-v1",
+      "scoreReasons": {
+        "relevance": "题目/公开摘要匹配“litter、decomposition、soil carbon、carbon cycling”；仅用于相关性排序，不能据此推断实验细节。",
+        "transferability": "题目/公开摘要匹配“experiment、factorial”；具体迁移条件待全文及设备核实。",
+        "decomposition": "题目/公开摘要匹配“mechanism、factorial、interaction、mediat、contrasting”；仅用于相关性排序，不能据此推断实验细节。",
+        "frontier": "题目/公开摘要匹配“mechanism”；仅为候选机制信号，不能证明文献空白。"
+      },
+      "evidenceLevel": "abstract",
+      "readingPriority": "优先核验摘要与方法",
+      "deepRead": {
+        "status": "abstract-only",
+        "evidenceLevel": "abstract",
+        "sections": [
+          {
+            "label": "问题起源",
+            "text": "公开摘要可得；当前为规则精选，具体研究问题的中文解读未完成。",
+            "evidence": [
+              {
+                "url": "https://api.crossref.org/works/10.1111%2F1365-2745.70513",
+                "locator": "Abstract"
+              }
+            ]
+          },
+          {
+            "label": "假设拆分",
+            "text": "深读未完成，不能据此确定实验或分析细节。",
+            "evidence": []
+          },
+          {
+            "label": "处理与对照",
+            "text": "深读未完成，不能据此确定实验或分析细节。",
+            "evidence": []
+          },
+          {
+            "label": "实验单位和测量",
+            "text": "深读未完成，不能据此确定实验或分析细节。",
+            "evidence": []
+          },
+          {
+            "label": "分析方法",
+            "text": "深读未完成，不能据此确定实验或分析细节。",
+            "evidence": []
+          },
+          {
+            "label": "结论边界",
+            "text": "仅有摘要/题录，无法确认具体实验单位、样本数和因果边界。",
+            "evidence": []
+          },
+          {
+            "label": "可迁移方案",
+            "text": "深读未完成，不能据此确定实验或分析细节。",
+            "evidence": []
+          },
+          {
+            "label": "必要条件",
+            "text": "深读未完成，不能据此确定实验或分析细节。",
+            "evidence": []
+          }
+        ],
+        "necessaryConditions": "实验周期、设备和经费待核实",
+        "supplementsStatus": "补充材料未取得"
+      },
+      "feasibility": "待核实：实验周期、设备、场地和经费尚未确认",
+      "selectionTrack": "mainline",
+      "doi": "10.1111/1365-2745.70513",
+      "title": "Beyond litter quality: Root turnover strategies affect root decomposition via species‐specific soil conditioning",
+      "authors": [
+        {
+          "name": "Ziqi Ye",
+          "orcid": "https://orcid.org/0000-0002-7008-4380"
+        },
+        {
+          "name": "Yanmei Mu",
+          "orcid": "https://orcid.org/0000-0001-7244-8734"
+        },
+        {
+          "name": "Peter Ryser",
+          "orcid": "https://orcid.org/0000-0002-9495-9508"
+        }
+      ],
+      "journal": "Journal of Ecology",
+      "publishedAt": "2026-11-30",
+      "articleType": "research",
+      "doiUrl": "https://doi.org/10.1111/1365-2745.70513",
+      "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2745.70513",
+      "isOpenAccess": true,
+      "keywords": [
+        "Carbon cycling",
+        "litter",
+        "decomposition",
+        "soil carbon",
+        "Soil Carbon and Nitrogen Dynamics",
+        "Environmental and biological studies",
+        "Mycorrhizal Fungi and Plant Interactions",
+        "carbon cycling"
+      ],
+      "valueScores": {
+        "relevance": 70,
+        "transferability": 40,
+        "decomposition": 70,
+        "frontier": 10
+      },
+      "totalScore": 52,
+      "recommendationReason": "贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。",
+      "essence": {
+        "problem": "公开摘要可得；当前为规则精选，具体研究问题的中文解读未完成。",
+        "design": "题目/摘要含“experiment、factorial”方法信号；不能据此确定处理、对照、实验单位或样本量。",
+        "innovation": "前沿评分仅作机制线索提示，创新性尚未通过相关文献核验。",
+        "transferableIdeas": "先核查论文的问题、变量与对照链条；向森林干旱与分解课题迁移须单独验证场地、周期、设备和经费。",
+        "limitations": "仅有题录和公开摘要的规则解读；不推断实验细节或因果，不构成全文深读。",
+        "results": "主要结果的中文核验未完成，请阅读摘要与原文。",
+        "summaryMode": "rules",
+        "evidenceConfidence": "abstract"
+      },
+      "methodSignals": [],
+      "sources": [
+        {
+          "name": "Crossref",
+          "url": "https://api.crossref.org/works/10.1111%2F1365-2745.70513"
+        },
+        {
+          "name": "OpenAlex",
+          "url": "https://openalex.org/W7241576294"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "criteriaVersion": "ecology-topic-v1",
       "scoreReasons": {
         "relevance": "题目/公开摘要匹配“litter、decomposition、forest、subtropical”；仅用于相关性排序，不能据此推断实验细节。",
@@ -189,7 +317,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "criteriaVersion": "ecology-topic-v1",
       "scoreReasons": {
         "relevance": "题目/公开摘要匹配“decomposition、soil carbon、soil organic carbon、carbon sequestration、necromass”；仅用于相关性排序，不能据此推断实验细节。",
@@ -335,7 +463,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "criteriaVersion": "ecology-topic-v1",
       "scoreReasons": {
         "relevance": "题目/公开摘要匹配“litter、soil carbon、soil organic carbon、carbon sequestration、forest”；仅用于相关性排序，不能据此推断实验细节。",
@@ -481,7 +609,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "criteriaVersion": "ecology-topic-v1",
       "scoreReasons": {
         "relevance": "题目/公开摘要匹配“decomposition、soil carbon、mineral-associated”；仅用于相关性排序，不能据此推断实验细节。",
@@ -605,7 +733,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "criteriaVersion": "ecology-topic-v1",
       "scoreReasons": {
         "relevance": "题目/公开摘要匹配“deadwood、forest”；仅用于相关性排序，不能据此推断实验细节。",
@@ -615,59 +743,6 @@
       },
       "evidenceLevel": "abstract",
       "readingPriority": "优先核验摘要与方法",
-      "deepRead": {
-        "status": "abstract-only",
-        "evidenceLevel": "abstract",
-        "sections": [
-          {
-            "label": "问题起源",
-            "text": "公开摘要可得；当前为规则精选，具体研究问题的中文解读未完成。",
-            "evidence": [
-              {
-                "url": "https://api.crossref.org/works/10.1111%2Fgcb.71197",
-                "locator": "Abstract"
-              }
-            ]
-          },
-          {
-            "label": "假设拆分",
-            "text": "深读未完成，不能据此确定实验或分析细节。",
-            "evidence": []
-          },
-          {
-            "label": "处理与对照",
-            "text": "深读未完成，不能据此确定实验或分析细节。",
-            "evidence": []
-          },
-          {
-            "label": "实验单位和测量",
-            "text": "深读未完成，不能据此确定实验或分析细节。",
-            "evidence": []
-          },
-          {
-            "label": "分析方法",
-            "text": "深读未完成，不能据此确定实验或分析细节。",
-            "evidence": []
-          },
-          {
-            "label": "结论边界",
-            "text": "仅有摘要/题录，无法确认具体实验单位、样本数和因果边界。",
-            "evidence": []
-          },
-          {
-            "label": "可迁移方案",
-            "text": "深读未完成，不能据此确定实验或分析细节。",
-            "evidence": []
-          },
-          {
-            "label": "必要条件",
-            "text": "深读未完成，不能据此确定实验或分析细节。",
-            "evidence": []
-          }
-        ],
-        "necessaryConditions": "实验周期、设备和经费待核实",
-        "supplementsStatus": "补充材料未取得"
-      },
       "feasibility": "待核实：实验周期、设备、场地和经费尚未确认",
       "selectionTrack": "mainline",
       "doi": "10.1111/gcb.71197",
@@ -765,7 +840,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "criteriaVersion": "ecology-topic-v1",
       "scoreReasons": {
         "relevance": "题目/公开摘要匹配“soil carbon、carbon cycle、subtropical”；仅用于相关性排序，不能据此推断实验细节。",
@@ -948,7 +1023,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "criteriaVersion": "ecology-topic-v1",
       "scoreReasons": {
         "relevance": "题目/公开摘要匹配“decomposition、soil carbon、soil organic carbon、forest”；仅用于相关性排序，不能据此推断实验细节。",
@@ -1000,8 +1075,8 @@
       "publishedAt": "2026-11-29",
       "articleType": "research",
       "doiUrl": "https://doi.org/10.1111/1365-2435.70511",
-      "oaUrl": null,
-      "isOpenAccess": false,
+      "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2435.70511",
+      "isOpenAccess": true,
       "keywords": [
         "Carbon cycling",
         "Climate change",
@@ -1009,7 +1084,8 @@
         "Modeling and AI",
         "decomposition",
         "soil carbon",
-        "soil organic carbon"
+        "soil organic carbon",
+        "Soil Carbon and Nitrogen Dynamics"
       ],
       "valueScores": {
         "relevance": 80,
@@ -1034,93 +1110,10 @@
         {
           "name": "Crossref",
           "url": "https://api.crossref.org/works/10.1111%2F1365-2435.70511"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "criteriaVersion": "ecology-topic-v1",
-      "scoreReasons": {
-        "relevance": "题目/公开摘要匹配“litter、decomposition、soil organic matter”；仅用于相关性排序，不能据此推断实验细节。",
-        "transferability": "题目/公开摘要匹配“experiment”；具体迁移条件待全文及设备核实。",
-        "decomposition": "题目/公开摘要匹配“contrasting”；仅用于相关性排序，不能据此推断实验细节。",
-        "frontier": "题目/公开摘要匹配“unknown”；仅为候选机制信号，不能证明文献空白。"
-      },
-      "evidenceLevel": "abstract",
-      "readingPriority": "优先核验摘要与方法",
-      "feasibility": "待核实：实验周期、设备、场地和经费尚未确认",
-      "selectionTrack": "mainline",
-      "doi": "10.1111/1365-2435.70478",
-      "title": "Herbivore versus detritivore effect on decomposition through leaf conversion into faeces",
-      "authors": [
-        {
-          "name": "Mathieu Coulis",
-          "orcid": "https://orcid.org/0000-0001-5895-8519"
-        },
-        {
-          "name": "Christiane Mauriol",
-          "orcid": null
-        },
-        {
-          "name": "Nelly Telle",
-          "orcid": null
-        },
-        {
-          "name": "Sonia Minatchi",
-          "orcid": null
-        },
-        {
-          "name": "Laure Hannibal",
-          "orcid": null
-        },
-        {
-          "name": "François‐Xavier Joly",
-          "orcid": "https://orcid.org/0000-0002-4453-865X"
-        }
-      ],
-      "journal": "Functional Ecology",
-      "publishedAt": "2026-11-02",
-      "articleType": "research",
-      "doiUrl": "https://doi.org/10.1111/1365-2435.70478",
-      "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2435.70478",
-      "isOpenAccess": true,
-      "keywords": [
-        "litter",
-        "decomposition",
-        "soil organic matter",
-        "leaf litter decomposition",
-        "leaf senescence",
-        "green leaves",
-        "caterpillars",
-        "millipedes"
-      ],
-      "valueScores": {
-        "relevance": 70,
-        "transferability": 25,
-        "decomposition": 14,
-        "frontier": 10
-      },
-      "totalScore": 36,
-      "recommendationReason": "贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。",
-      "essence": {
-        "problem": "公开摘要可得；当前为规则精选，具体研究问题的中文解读未完成。",
-        "design": "题目/摘要含“experiment”方法信号；不能据此确定处理、对照、实验单位或样本量。",
-        "innovation": "前沿评分仅作机制线索提示，创新性尚未通过相关文献核验。",
-        "transferableIdeas": "先核查论文的问题、变量与对照链条；向森林干旱与分解课题迁移须单独验证场地、周期、设备和经费。",
-        "limitations": "仅有题录和公开摘要的规则解读；不推断实验细节或因果，不构成全文深读。",
-        "results": "主要结果的中文核验未完成，请阅读摘要与原文。",
-        "summaryMode": "rules",
-        "evidenceConfidence": "abstract"
-      },
-      "methodSignals": [],
-      "sources": [
-        {
-          "name": "Crossref",
-          "url": "https://api.crossref.org/works/10.1111%2F1365-2435.70478"
         },
         {
           "name": "OpenAlex",
-          "url": "https://openalex.org/W7225109783"
+          "url": "https://openalex.org/W7241592350"
         }
       ]
     },
@@ -1316,15 +1309,15 @@
     "kind": "monthly",
     "target": 10,
     "selectedCount": 10,
-    "candidateCount": 79,
+    "candidateCount": 84,
     "mainlineCount": 8,
     "inspirationCount": 2,
     "reviewCount": 0,
     "journalCounts": {
+      "journal-of-ecology": 2,
       "jpe": 2,
-      "functional-ecology": 3,
+      "functional-ecology": 2,
       "global-change-biology": 3,
-      "journal-of-ecology": 1,
       "ecology": 1
     },
     "maxPerJournal": 3,
@@ -1338,15 +1331,15 @@
       "exhausted": false
     },
     "llmUsed": false,
-    "sourceCandidateCount": 402,
+    "sourceCandidateCount": 425,
     "coverage": [
       {
         "journalId": "jpe",
         "name": "Journal of Plant Ecology",
         "issn": "1752-9921",
         "pages": 1,
-        "totalResults": 22,
-        "retrievedCount": 22,
+        "totalResults": 24,
+        "retrievedCount": 24,
         "complete": true,
         "error": null
       },
@@ -1355,8 +1348,8 @@
         "name": "iMeta",
         "issn": "2770-596X",
         "pages": 1,
-        "totalResults": 10,
-        "retrievedCount": 10,
+        "totalResults": 12,
+        "retrievedCount": 12,
         "complete": true,
         "error": null
       },
@@ -1385,7 +1378,7 @@
         "name": "Eco-Environment & Health",
         "issn": "2772-9850",
         "pages": 1,
-        "totalResults": 4,
+        "totalResults": 5,
         "retrievedCount": 0,
         "complete": true,
         "error": null
@@ -1405,8 +1398,8 @@
         "name": "Journal of Ecology",
         "issn": "0022-0477",
         "pages": 1,
-        "totalResults": 28,
-        "retrievedCount": 27,
+        "totalResults": 30,
+        "retrievedCount": 29,
         "complete": true,
         "error": null
       },
@@ -1425,8 +1418,8 @@
         "name": "Nature Ecology & Evolution",
         "issn": "2397-334X",
         "pages": 1,
-        "totalResults": 18,
-        "retrievedCount": 18,
+        "totalResults": 19,
+        "retrievedCount": 19,
         "complete": true,
         "error": null
       },
@@ -1435,8 +1428,8 @@
         "name": "Nature Climate Change",
         "issn": "1758-678X",
         "pages": 1,
-        "totalResults": 22,
-        "retrievedCount": 22,
+        "totalResults": 25,
+        "retrievedCount": 25,
         "complete": true,
         "error": null
       },
@@ -1455,8 +1448,8 @@
         "name": "New Phytologist",
         "issn": "0028-646X",
         "pages": 1,
-        "totalResults": 83,
-        "retrievedCount": 79,
+        "totalResults": 88,
+        "retrievedCount": 84,
         "complete": true,
         "error": null
       },
@@ -1475,8 +1468,8 @@
         "name": "Global Ecology and Biogeography",
         "issn": "1466-822X",
         "pages": 1,
-        "totalResults": 23,
-        "retrievedCount": 21,
+        "totalResults": 24,
+        "retrievedCount": 22,
         "complete": true,
         "error": null
       },
@@ -1485,7 +1478,7 @@
         "name": "Soil Biology and Biochemistry",
         "issn": "0038-0717",
         "pages": 1,
-        "totalResults": 33,
+        "totalResults": 31,
         "retrievedCount": 0,
         "complete": true,
         "error": null
@@ -1504,9 +1497,9 @@
         "journalId": "nature",
         "name": "Nature",
         "issn": "0028-0836",
-        "pages": 4,
-        "totalResults": 398,
-        "retrievedCount": 397,
+        "pages": 5,
+        "totalResults": 410,
+        "retrievedCount": 408,
         "complete": true,
         "error": null
       },
@@ -1525,8 +1518,8 @@
         "name": "Nature Communications",
         "issn": "2041-1723",
         "pages": 5,
-        "totalResults": 684,
-        "retrievedCount": 496,
+        "totalResults": 736,
+        "retrievedCount": 498,
         "complete": false,
         "error": null
       },
@@ -1545,8 +1538,8 @@
         "name": "Proceedings of the National Academy of Sciences",
         "issn": "0027-8424",
         "pages": 4,
-        "totalResults": 367,
-        "retrievedCount": 349,
+        "totalResults": 394,
+        "retrievedCount": 371,
         "complete": true,
         "error": null
       },
