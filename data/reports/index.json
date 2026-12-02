@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T15:57:33.209Z",
+  "updatedAt": "2026-12-02T21:34:55.621Z",
   "daily": [
+    {
+      "kind": "daily",
+      "criteriaVersion": "ecology-topic-v1",
+      "searchText": "Plant size rather than density regulates grassland aboveground productivity responses to drought 贴近分解/森林土壤碳主线；包含干旱或水分变化信号。 Climate change decomposition drought Long‐Term Organic Substitution Drives Seasonal Divergence of Microbial Carbon Fixation Pathways and Metabolic Efficiency in Paddy Soils 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Carbon cycling Climate change Restoration and management Multi-omics and health soil carbon necromass mineral-associated Global experimental warming reveals divergent reorganization of soil organic carbon fractions driven by magnitude and duration 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Carbon cycling Climate change Modeling and AI soil carbon soil organic carbon mineral-associated Resource stoichiometry and acidification, not resource availability, drive ecosystem responses to nutrient enrichment 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Biodiversity Modeling and AI Global Variability in the Climatic Controls of Timberline: Evidence From Satellite Observations 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Biodiversity Ecosystem monitoring precipitation",
+      "reportId": "2026-12-03",
+      "date": "2026-12-03",
+      "period": {
+        "from": "2026-11-04",
+        "to": "2026-12-03"
+      },
+      "generatedAt": "2026-12-02T21:34:55.621Z",
+      "paperCount": 5,
+      "title": "生态学高价值论文日报 · 2026-12-03",
+      "path": "daily/2026-12-03.json",
+      "journals": [
+        "Ecology",
+        "Global Change Biology",
+        "Proceedings of the National Academy of Sciences"
+      ],
+      "keywords": [
+        "Climate change",
+        "decomposition",
+        "drought",
+        "Carbon cycling",
+        "Restoration and management",
+        "Multi-omics and health",
+        "soil carbon",
+        "necromass",
+        "mineral-associated",
+        "Modeling and AI",
+        "soil organic carbon",
+        "Biodiversity",
+        "Ecosystem monitoring",
+        "precipitation"
+      ],
+      "paperDois": [
+        "10.1002/ecy.70650",
+        "10.1111/gcb.71215",
+        "10.1073/pnas.2624262123",
+        "10.1002/ecy.70585",
+        "10.1111/gcb.71212"
+      ],
+      "warnings": [
+        "Nature Communications 检索达到页数上限，覆盖不完整",
+        "公开摘要页 10.1073/pnas.2526434123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2624262123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aei2154 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/science.adu9593 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2616772123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aee6210 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2607492123 失败：HTTP 403 Forbidden",
+        "模型不可用：采用规则评分，摘要解读与深读未完成"
+      ]
+    },
     {
       "kind": "daily",
       "criteriaVersion": "ecology-topic-v1",
