@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T21:34:55.621Z",
+  "updatedAt": "2026-12-04T00:58:30.936Z",
   "daily": [
+    {
+      "kind": "daily",
+      "criteriaVersion": "ecology-topic-v1",
+      "searchText": "Top predator contributes synergies of biodiversity and ecosystem service but depends on efficient governance 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Biodiversity Restoration and management carbon sequestration Land Use and Ecosystem Services Wildlife Ecology and Conservation Conservation, Biodiversity, and Resource Management RNA ‐directed DNA methylation of two PtrCAld5H promoters regulates syringyl‐monolignol biosynthesis during wood formation 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Long‐term fertilization is associated with evolutionary divergence in plant height but not drought resilience 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Modeling and AI Restoration and management drought Above- and below-ground growth coordination increases phylogeny-competitiveness relationships of alien plants under biotic stress 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Divergent environmental thresholds for mineral-associated and particulate organic carbon across the Qinghai-Tibet Plateau alpine grasslands 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Carbon cycling Climate change Modeling and AI soil organic carbon mineral-associated moisture",
+      "reportId": "2026-12-04",
+      "date": "2026-12-04",
+      "period": {
+        "from": "2026-11-05",
+        "to": "2026-12-04"
+      },
+      "generatedAt": "2026-12-04T00:58:30.936Z",
+      "paperCount": 5,
+      "title": "生态学高价值论文日报 · 2026-12-04",
+      "path": "daily/2026-12-04.json",
+      "journals": [
+        "Science Advances",
+        "New Phytologist",
+        "Journal of Ecology",
+        "Journal of Plant Ecology"
+      ],
+      "keywords": [
+        "Carbon cycling",
+        "Biodiversity",
+        "Restoration and management",
+        "carbon sequestration",
+        "Land Use and Ecosystem Services",
+        "Wildlife Ecology and Conservation",
+        "Conservation, Biodiversity, and Resource Management",
+        "Climate change",
+        "Modeling and AI",
+        "drought",
+        "soil organic carbon",
+        "mineral-associated",
+        "moisture"
+      ],
+      "paperDois": [
+        "10.1126/sciadv.aej1024",
+        "10.1111/nph.71797",
+        "10.1111/1365-2745.70514",
+        "10.1093/jpe/rtag293",
+        "10.1093/jpe/rtag294"
+      ],
+      "warnings": [
+        "Nature Communications 检索达到页数上限，覆盖不完整",
+        "公开摘要页 10.1073/pnas.2526434123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aej1024 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2624262123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aei2154 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/science.adu9593 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2616772123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aee6210 失败：HTTP 403 Forbidden",
+        "模型不可用：采用规则评分，摘要解读与深读未完成"
+      ]
+    },
     {
       "kind": "daily",
       "criteriaVersion": "ecology-topic-v1",
