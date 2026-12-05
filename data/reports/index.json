@@ -1,7 +1,58 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T00:58:30.936Z",
+  "updatedAt": "2026-12-05T07:31:18.181Z",
   "daily": [
+    {
+      "kind": "daily",
+      "criteriaVersion": "ecology-topic-v1",
+      "searchText": "Decadal Cooling Outweighs Warming in Affecting Soil Organic Carbon in Mountain Grasslands 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Climate change decomposition soil organic carbon necromass soil organic matter Drought legacy intensifies negative conspecific feedback in native but not invasive plants 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change drought Scale‐dependent impacts of beta diversity on temporal stability via spatial asynchrony 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Biodiversity Restoration and management Contrasting skewness and fattening of meander bends in alluvial and bedrock rivers: A wavelet-based analysis 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Multiple abiotic filtering pathways reveal residual N effects on biodiversity–multifunctionality relationships 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Biodiversity moisture",
+      "reportId": "2026-12-05",
+      "date": "2026-12-05",
+      "period": {
+        "from": "2026-11-06",
+        "to": "2026-12-05"
+      },
+      "generatedAt": "2026-12-05T07:31:18.181Z",
+      "paperCount": 5,
+      "title": "生态学高价值论文日报 · 2026-12-05",
+      "path": "daily/2026-12-05.json",
+      "journals": [
+        "Global Change Biology",
+        "Journal of Ecology",
+        "Ecology",
+        "Proceedings of the National Academy of Sciences"
+      ],
+      "keywords": [
+        "Carbon cycling",
+        "Climate change",
+        "decomposition",
+        "soil organic carbon",
+        "necromass",
+        "soil organic matter",
+        "drought",
+        "Biodiversity",
+        "Restoration and management",
+        "moisture"
+      ],
+      "paperDois": [
+        "10.1111/gcb.71229",
+        "10.1111/1365-2745.70515",
+        "10.1002/ecy.70649",
+        "10.1073/pnas.2614874123",
+        "10.1111/1365-2745.70517"
+      ],
+      "warnings": [
+        "Nature Communications 检索达到页数上限，覆盖不完整",
+        "公开摘要页 10.1073/pnas.2526434123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aej1024 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2624262123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aei2154 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2616772123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aee6210 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2614874123 失败：HTTP 403 Forbidden",
+        "模型不可用：采用规则评分，摘要解读与深读未完成"
+      ]
+    },
     {
       "kind": "daily",
       "criteriaVersion": "ecology-topic-v1",
