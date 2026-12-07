@@ -1,0 +1,756 @@
+{
+  "version": 2,
+  "criteriaVersion": "ecology-topic-v1",
+  "kind": "daily",
+  "reportId": "2026-12-07",
+  "date": "2026-12-07",
+  "period": {
+    "from": "2026-11-08",
+    "to": "2026-12-07"
+  },
+  "generatedAt": "2026-12-07T07:53:29.301Z",
+  "selectionTitle": "生态学高价值论文日报 · 2026-12-07",
+  "paperCount": 5,
+  "papers": [
+    {
+      "rank": 1,
+      "criteriaVersion": "ecology-topic-v1",
+      "scoreReasons": {
+        "relevance": "未发现明确匹配信号，不据期刊名气补分。",
+        "transferability": "题目/公开摘要匹配“experiment、measurement”；具体迁移条件待全文及设备核实。",
+        "decomposition": "题目/公开摘要匹配“mechanism”；仅用于相关性排序，不能据此推断实验细节。",
+        "frontier": "题目/公开摘要匹配“mechanism”；仅为候选机制信号，不能证明文献空白。"
+      },
+      "evidenceLevel": "abstract",
+      "readingPriority": "机制/方法参考",
+      "feasibility": "待核实：实验周期、设备、场地和经费尚未确认",
+      "selectionTrack": "inspiration",
+      "doi": "10.1002/ecy.70655",
+      "title": "High diversity in grasslands increases temporal stability in arthropod communities and functions",
+      "authors": [
+        {
+          "name": "Anne Ebeling",
+          "orcid": null
+        },
+        {
+          "name": "Walter D. Espíndola",
+          "orcid": null
+        },
+        {
+          "name": "Maximilian Bröcher",
+          "orcid": "https://orcid.org/0000-0003-2570-092X"
+        },
+        {
+          "name": "Sebastian T. Meyer",
+          "orcid": null
+        }
+      ],
+      "journal": "Ecology",
+      "publishedAt": "2026-12-02",
+      "articleType": "research",
+      "doiUrl": "https://doi.org/10.1002/ecy.70655",
+      "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ecy.70655",
+      "isOpenAccess": true,
+      "keywords": [
+        "Biodiversity",
+        "plant species richness",
+        "temporal stability",
+        "arthropod communities",
+        "grassland",
+        "herbivory",
+        "predation",
+        "arthropod biomass"
+      ],
+      "valueScores": {
+        "relevance": 0,
+        "transferability": 30,
+        "decomposition": 14,
+        "frontier": 10
+      },
+      "totalScore": 13,
+      "recommendationReason": "跨方向方法参考；与森林分解及土壤碳主线的联系需核实。",
+      "essence": {
+        "problem": "公开摘要可得；当前为规则精选，具体研究问题的中文解读未完成。",
+        "design": "题目/摘要含“experiment、measurement”方法信号；不能据此确定处理、对照、实验单位或样本量。",
+        "innovation": "前沿评分仅作机制线索提示，创新性尚未通过相关文献核验。",
+        "transferableIdeas": "先核查论文的问题、变量与对照链条；向森林干旱与分解课题迁移须单独验证场地、周期、设备和经费。",
+        "limitations": "仅有题录和公开摘要的规则解读；不推断实验细节或因果，不构成全文深读。",
+        "results": "主要结果的中文核验未完成，请阅读摘要与原文。",
+        "summaryMode": "rules",
+        "evidenceConfidence": "abstract"
+      },
+      "methodSignals": [],
+      "sources": [
+        {
+          "name": "Crossref",
+          "url": "https://api.crossref.org/works/10.1002%2Fecy.70655"
+        },
+        {
+          "name": "OpenAlex",
+          "url": "https://openalex.org/W7242252840"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "criteriaVersion": "ecology-topic-v1",
+      "scoreReasons": {
+        "relevance": "未发现明确匹配信号，不据期刊名气补分。",
+        "transferability": "题目/公开摘要匹配“random”；具体迁移条件待全文及设备核实。",
+        "decomposition": "题目/公开摘要匹配“mechanism、compare”；仅用于相关性排序，不能据此推断实验细节。",
+        "frontier": "题目/公开摘要匹配“mechanism”；仅为候选机制信号，不能证明文献空白。"
+      },
+      "evidenceLevel": "abstract",
+      "readingPriority": "机制/方法参考",
+      "feasibility": "待核实：实验周期、设备、场地和经费尚未确认",
+      "selectionTrack": "inspiration",
+      "doi": "10.1002/ecy.70569",
+      "title": "Best practices for handling missing data in autoregressive models of ecological time series",
+      "authors": [
+        {
+          "name": "Alice E. Stears",
+          "orcid": "https://orcid.org/0000-0002-1325-6641"
+        },
+        {
+          "name": "Melissa DeSiervo",
+          "orcid": "https://orcid.org/0000-0002-6373-025X"
+        },
+        {
+          "name": "Dustin G. Gannon",
+          "orcid": "https://orcid.org/0000-0002-6936-8626"
+        },
+        {
+          "name": "Amy Patterson",
+          "orcid": "https://orcid.org/0000-0002-7725-0652"
+        },
+        {
+          "name": "Alice M. Carter",
+          "orcid": "https://orcid.org/0000-0002-7225-7249"
+        },
+        {
+          "name": "Joanna R. Blaszczak",
+          "orcid": "https://orcid.org/0000-0001-5122-0829"
+        },
+        {
+          "name": "Matt Trentman",
+          "orcid": "https://orcid.org/0000-0001-9290-8670"
+        },
+        {
+          "name": "Eliza Grames",
+          "orcid": "https://orcid.org/0000-0003-1743-6815"
+        },
+        {
+          "name": "Robert O. Hall",
+          "orcid": "https://orcid.org/0000-0002-0763-5346"
+        },
+        {
+          "name": "Joshua P. Jahner",
+          "orcid": "https://orcid.org/0000-0001-8121-6783"
+        },
+        {
+          "name": "Saheed O. Jimoh",
+          "orcid": "https://orcid.org/0000-0002-3238-9079"
+        },
+        {
+          "name": "Courtenay A. Ray",
+          "orcid": "https://orcid.org/0000-0002-2276-5915"
+        },
+        {
+          "name": "Christa L. Torrens",
+          "orcid": "https://orcid.org/0000-0002-1036-7645"
+        },
+        {
+          "name": "Lauren Shoemaker",
+          "orcid": "https://orcid.org/0000-0002-4465-8432"
+        },
+        {
+          "name": "Christopher Weiss‐Lehman",
+          "orcid": "https://orcid.org/0000-0003-1793-235X"
+        }
+      ],
+      "journal": "Ecology",
+      "publishedAt": "2026-12-02",
+      "articleType": "research",
+      "doiUrl": "https://doi.org/10.1002/ecy.70569",
+      "oaUrl": null,
+      "isOpenAccess": false,
+      "keywords": [
+        "Modeling and AI"
+      ],
+      "valueScores": {
+        "relevance": 0,
+        "transferability": 15,
+        "decomposition": 28,
+        "frontier": 10
+      },
+      "totalScore": 12,
+      "recommendationReason": "跨方向方法参考；与森林分解及土壤碳主线的联系需核实。",
+      "essence": {
+        "problem": "公开摘要可得；当前为规则精选，具体研究问题的中文解读未完成。",
+        "design": "题目/摘要含“random”方法信号；不能据此确定处理、对照、实验单位或样本量。",
+        "innovation": "前沿评分仅作机制线索提示，创新性尚未通过相关文献核验。",
+        "transferableIdeas": "先核查论文的问题、变量与对照链条；向森林干旱与分解课题迁移须单独验证场地、周期、设备和经费。",
+        "limitations": "仅有题录和公开摘要的规则解读；不推断实验细节或因果，不构成全文深读。",
+        "results": "主要结果的中文核验未完成，请阅读摘要与原文。",
+        "summaryMode": "rules",
+        "evidenceConfidence": "abstract"
+      },
+      "methodSignals": [],
+      "sources": [
+        {
+          "name": "Crossref",
+          "url": "https://api.crossref.org/works/10.1002%2Fecy.70569"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "criteriaVersion": "ecology-topic-v1",
+      "scoreReasons": {
+        "relevance": "未发现明确匹配信号，不据期刊名气补分。",
+        "transferability": "题目/公开摘要匹配“experiment、measurement”；具体迁移条件待全文及设备核实。",
+        "decomposition": "题目/公开摘要匹配“interaction”；仅用于相关性排序，不能据此推断实验细节。",
+        "frontier": "未发现明确匹配信号，不据期刊名气补分。"
+      },
+      "evidenceLevel": "abstract",
+      "readingPriority": "机制/方法参考",
+      "feasibility": "待核实：实验周期、设备、场地和经费尚未确认",
+      "selectionTrack": "inspiration",
+      "doi": "10.1093/jpe/rtag279",
+      "title": "Coastal plant invasion establishes cross-ecosystem trophic linkages and may generate ecological trap-like conditions for native mammals",
+      "authors": [
+        {
+          "name": "Wenlong Wang",
+          "orcid": null
+        },
+        {
+          "name": "Zhonghua Ning",
+          "orcid": null
+        },
+        {
+          "name": "Cong Chen",
+          "orcid": "https://orcid.org/0000-0001-8763-2358"
+        },
+        {
+          "name": "Tian Xie",
+          "orcid": null
+        },
+        {
+          "name": "Zhenchang Zhu",
+          "orcid": null
+        },
+        {
+          "name": "Wenwen Liu",
+          "orcid": null
+        },
+        {
+          "name": "Youzheng Zhang",
+          "orcid": null
+        },
+        {
+          "name": "Qing Wang",
+          "orcid": null
+        },
+        {
+          "name": "Guogui Chen",
+          "orcid": null
+        },
+        {
+          "name": "Jiakai Liu",
+          "orcid": "https://orcid.org/0000-0002-3337-1962"
+        },
+        {
+          "name": "Zhenming Zhang",
+          "orcid": null
+        },
+        {
+          "name": "Mingxiang Zhang",
+          "orcid": null
+        },
+        {
+          "name": "Tjeerd J Bouma",
+          "orcid": null
+        },
+        {
+          "name": "Baoshan Cui",
+          "orcid": null
+        }
+      ],
+      "journal": "Journal of Plant Ecology",
+      "publishedAt": "2026-11-30",
+      "articleType": "research",
+      "doiUrl": "https://doi.org/10.1093/jpe/rtag279",
+      "oaUrl": null,
+      "isOpenAccess": false,
+      "keywords": [
+        "Ecosystem monitoring"
+      ],
+      "valueScores": {
+        "relevance": 0,
+        "transferability": 30,
+        "decomposition": 14,
+        "frontier": 0
+      },
+      "totalScore": 12,
+      "recommendationReason": "跨方向方法参考；与森林分解及土壤碳主线的联系需核实。",
+      "essence": {
+        "problem": "公开摘要可得；当前为规则精选，具体研究问题的中文解读未完成。",
+        "design": "题目/摘要含“experiment、measurement”方法信号；不能据此确定处理、对照、实验单位或样本量。",
+        "innovation": "前沿评分仅作机制线索提示，创新性尚未通过相关文献核验。",
+        "transferableIdeas": "先核查论文的问题、变量与对照链条；向森林干旱与分解课题迁移须单独验证场地、周期、设备和经费。",
+        "limitations": "仅有题录和公开摘要的规则解读；不推断实验细节或因果，不构成全文深读。",
+        "results": "主要结果的中文核验未完成，请阅读摘要与原文。",
+        "summaryMode": "rules",
+        "evidenceConfidence": "abstract"
+      },
+      "methodSignals": [
+        "field experiment",
+        "field survey"
+      ],
+      "sources": [
+        {
+          "name": "Crossref",
+          "url": "https://api.crossref.org/works/10.1093%2Fjpe%2Frtag279"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "criteriaVersion": "ecology-topic-v1",
+      "scoreReasons": {
+        "relevance": "未发现明确匹配信号，不据期刊名气补分。",
+        "transferability": "未发现明确匹配信号，不据期刊名气补分。",
+        "decomposition": "题目/公开摘要匹配“interaction、mediat”；仅用于相关性排序，不能据此推断实验细节。",
+        "frontier": "题目/公开摘要匹配“unclear”；仅为候选机制信号，不能证明文献空白。"
+      },
+      "evidenceLevel": "abstract",
+      "readingPriority": "机制/方法参考",
+      "feasibility": "待核实：实验周期、设备、场地和经费尚未确认",
+      "selectionTrack": "inspiration",
+      "doi": "10.1093/jpe/rtag287",
+      "title": "Shifts in soil microbial communities mediated by carbon and phosphorus co-limitation along elevations in Hengduan Mountains",
+      "authors": [
+        {
+          "name": "Haoying Gao",
+          "orcid": null
+        },
+        {
+          "name": "Qian Zhang",
+          "orcid": null
+        },
+        {
+          "name": "Zhican Zheng",
+          "orcid": null
+        },
+        {
+          "name": "Xiuxian Men",
+          "orcid": null
+        },
+        {
+          "name": "Zhengyi Huang",
+          "orcid": null
+        },
+        {
+          "name": "Yong Bao",
+          "orcid": null
+        },
+        {
+          "name": "Minghui Wu",
+          "orcid": null
+        },
+        {
+          "name": "Xiaoli Cheng",
+          "orcid": "https://orcid.org/0009-0009-8463-8725"
+        }
+      ],
+      "journal": "Journal of Plant Ecology",
+      "publishedAt": "2026-12-02",
+      "articleType": "research",
+      "doiUrl": "https://doi.org/10.1093/jpe/rtag287",
+      "oaUrl": null,
+      "isOpenAccess": false,
+      "keywords": [
+        "Plant-soil interactions",
+        "Soil ecology"
+      ],
+      "valueScores": {
+        "relevance": 5,
+        "transferability": 0,
+        "decomposition": 28,
+        "frontier": 10
+      },
+      "totalScore": 9,
+      "recommendationReason": "跨方向方法参考；与森林分解及土壤碳主线的联系需核实。",
+      "essence": {
+        "problem": "公开摘要可得；当前为规则精选，具体研究问题的中文解读未完成。",
+        "design": "规则未识别到明确方法信号，需阅读原文确认。",
+        "innovation": "前沿评分仅作机制线索提示，创新性尚未通过相关文献核验。",
+        "transferableIdeas": "先核查论文的问题、变量与对照链条；向森林干旱与分解课题迁移须单独验证场地、周期、设备和经费。",
+        "limitations": "仅有题录和公开摘要的规则解读；不推断实验细节或因果，不构成全文深读。",
+        "results": "主要结果的中文核验未完成，请阅读摘要与原文。",
+        "summaryMode": "rules",
+        "evidenceConfidence": "abstract"
+      },
+      "methodSignals": [],
+      "sources": [
+        {
+          "name": "Crossref",
+          "url": "https://api.crossref.org/works/10.1093%2Fjpe%2Frtag287"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "criteriaVersion": "ecology-topic-v1",
+      "scoreReasons": {
+        "relevance": "未发现明确匹配信号，不据期刊名气补分。",
+        "transferability": "题目/公开摘要匹配“experiment”；具体迁移条件待全文及设备核实。",
+        "decomposition": "题目/公开摘要匹配“trade-off”；仅用于相关性排序，不能据此推断实验细节。",
+        "frontier": "题目/公开摘要匹配“unclear”；仅为候选机制信号，不能证明文献空白。"
+      },
+      "evidenceLevel": "abstract",
+      "readingPriority": "机制/方法参考",
+      "feasibility": "待核实：实验周期、设备、场地和经费尚未确认",
+      "selectionTrack": "inspiration",
+      "doi": "10.1111/1365-2745.70478",
+      "title": "Carotenoid functional groups underpin ecological strategies in phytoplankton",
+      "authors": [
+        {
+          "name": "Bruno Cremella",
+          "orcid": "https://orcid.org/0000-0001-7010-6386"
+        },
+        {
+          "name": "Sylvia Bonilla",
+          "orcid": null
+        },
+        {
+          "name": "Beatrix E. Beisner",
+          "orcid": null
+        },
+        {
+          "name": "Yannick Huot",
+          "orcid": null
+        }
+      ],
+      "journal": "Journal of Ecology",
+      "publishedAt": "2026-11-25",
+      "articleType": "research",
+      "doiUrl": "https://doi.org/10.1111/1365-2745.70478",
+      "oaUrl": null,
+      "isOpenAccess": false,
+      "keywords": [],
+      "valueScores": {
+        "relevance": 0,
+        "transferability": 15,
+        "decomposition": 14,
+        "frontier": 10
+      },
+      "totalScore": 9,
+      "recommendationReason": "跨方向方法参考；与森林分解及土壤碳主线的联系需核实。",
+      "essence": {
+        "problem": "公开摘要可得；当前为规则精选，具体研究问题的中文解读未完成。",
+        "design": "题目/摘要含“experiment”方法信号；不能据此确定处理、对照、实验单位或样本量。",
+        "innovation": "前沿评分仅作机制线索提示，创新性尚未通过相关文献核验。",
+        "transferableIdeas": "先核查论文的问题、变量与对照链条；向森林干旱与分解课题迁移须单独验证场地、周期、设备和经费。",
+        "limitations": "仅有题录和公开摘要的规则解读；不推断实验细节或因果，不构成全文深读。",
+        "results": "主要结果的中文核验未完成，请阅读摘要与原文。",
+        "summaryMode": "rules",
+        "evidenceConfidence": "abstract"
+      },
+      "methodSignals": [],
+      "sources": [
+        {
+          "name": "Crossref",
+          "url": "https://api.crossref.org/works/10.1111%2F1365-2745.70478"
+        }
+      ]
+    }
+  ],
+  "diagnostics": {
+    "kind": "daily",
+    "target": 5,
+    "minimum": 4,
+    "selectedCount": 5,
+    "candidateCount": 41,
+    "coreCandidateCount": 19,
+    "expansionCandidateCount": 22,
+    "expansionUsed": 2,
+    "advisorCount": 0,
+    "reviewCount": 0,
+    "journalCounts": {
+      "ecology": 2,
+      "jpe": 2,
+      "journal-of-ecology": 1
+    },
+    "maxPerJournal": 2,
+    "maxReviews": 1,
+    "budget": {
+      "limit": 12,
+      "attempts": 0,
+      "abstractDois": [],
+      "deepDois": [],
+      "gaps": 0,
+      "exhausted": false
+    },
+    "llmUsed": false,
+    "sourceCandidateCount": 81,
+    "coverage": [
+      {
+        "journalId": "jpe",
+        "name": "Journal of Plant Ecology",
+        "issn": "1752-9921",
+        "pages": 1,
+        "totalResults": 28,
+        "retrievedCount": 28,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "imeta",
+        "name": "iMeta",
+        "issn": "2770-596X",
+        "pages": 1,
+        "totalResults": 15,
+        "retrievedCount": 15,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "green-carbon",
+        "name": "Green Carbon",
+        "issn": "2950-1555",
+        "pages": 1,
+        "totalResults": 1,
+        "retrievedCount": 0,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "pedosphere",
+        "name": "Pedosphere",
+        "issn": "1002-0160",
+        "pages": 1,
+        "totalResults": 20,
+        "retrievedCount": 0,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "eeh",
+        "name": "Eco-Environment & Health",
+        "issn": "2772-9850",
+        "pages": 1,
+        "totalResults": 19,
+        "retrievedCount": 0,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "ecology-letters",
+        "name": "Ecology Letters",
+        "issn": "1461-023X",
+        "pages": 1,
+        "totalResults": 0,
+        "retrievedCount": 0,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "journal-of-ecology",
+        "name": "Journal of Ecology",
+        "issn": "0022-0477",
+        "pages": 1,
+        "totalResults": 12,
+        "retrievedCount": 11,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "ecological-indicators",
+        "name": "Ecological Indicators",
+        "issn": "1470-160X",
+        "pages": 0,
+        "totalResults": 0,
+        "retrievedCount": 0,
+        "complete": false,
+        "error": "HTTP 429 Too Many Requests"
+      },
+      {
+        "journalId": "nature-ecology-evolution",
+        "name": "Nature Ecology & Evolution",
+        "issn": "2397-334X",
+        "pages": 0,
+        "totalResults": 0,
+        "retrievedCount": 0,
+        "complete": false,
+        "error": "HTTP 429 Too Many Requests"
+      },
+      {
+        "journalId": "nature-climate-change",
+        "name": "Nature Climate Change",
+        "issn": "1758-678X",
+        "pages": 0,
+        "totalResults": 0,
+        "retrievedCount": 0,
+        "complete": false,
+        "error": "HTTP 429 Too Many Requests"
+      },
+      {
+        "journalId": "global-change-biology",
+        "name": "Global Change Biology",
+        "issn": "1354-1013",
+        "pages": 0,
+        "totalResults": 0,
+        "retrievedCount": 0,
+        "complete": false,
+        "error": "HTTP 429 Too Many Requests"
+      },
+      {
+        "journalId": "new-phytologist",
+        "name": "New Phytologist",
+        "issn": "0028-646X",
+        "pages": 0,
+        "totalResults": 0,
+        "retrievedCount": 0,
+        "complete": false,
+        "error": "HTTP 429 Too Many Requests"
+      },
+      {
+        "journalId": "functional-ecology",
+        "name": "Functional Ecology",
+        "issn": "0269-8463",
+        "pages": 0,
+        "totalResults": 0,
+        "retrievedCount": 0,
+        "complete": false,
+        "error": "HTTP 429 Too Many Requests"
+      },
+      {
+        "journalId": "geb",
+        "name": "Global Ecology and Biogeography",
+        "issn": "1466-822X",
+        "pages": 0,
+        "totalResults": 0,
+        "retrievedCount": 0,
+        "complete": false,
+        "error": "HTTP 429 Too Many Requests"
+      },
+      {
+        "journalId": "soil-biology-biochemistry",
+        "name": "Soil Biology and Biochemistry",
+        "issn": "0038-0717",
+        "pages": 0,
+        "totalResults": 0,
+        "retrievedCount": 0,
+        "complete": false,
+        "error": "HTTP 429 Too Many Requests"
+      },
+      {
+        "journalId": "ecology",
+        "name": "Ecology",
+        "issn": "0012-9658",
+        "pages": 1,
+        "totalResults": 17,
+        "retrievedCount": 15,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "nature",
+        "name": "Nature",
+        "issn": "0028-0836",
+        "pages": 3,
+        "totalResults": 384,
+        "retrievedCount": 299,
+        "complete": false,
+        "error": "HTTP 429 Too Many Requests"
+      },
+      {
+        "journalId": "science",
+        "name": "Science",
+        "issn": "0036-8075",
+        "pages": 0,
+        "totalResults": 0,
+        "retrievedCount": 0,
+        "complete": false,
+        "error": "HTTP 429 Too Many Requests"
+      },
+      {
+        "journalId": "nature-communications",
+        "name": "Nature Communications",
+        "issn": "2041-1723",
+        "pages": 0,
+        "totalResults": 0,
+        "retrievedCount": 0,
+        "complete": false,
+        "error": "HTTP 429 Too Many Requests"
+      },
+      {
+        "journalId": "science-advances",
+        "name": "Science Advances",
+        "issn": "2375-2548",
+        "pages": 0,
+        "totalResults": 0,
+        "retrievedCount": 0,
+        "complete": false,
+        "error": "HTTP 429 Too Many Requests"
+      },
+      {
+        "journalId": "pnas",
+        "name": "Proceedings of the National Academy of Sciences",
+        "issn": "0027-8424",
+        "pages": 0,
+        "totalResults": 0,
+        "retrievedCount": 0,
+        "complete": false,
+        "error": "HTTP 429 Too Many Requests"
+      },
+      {
+        "journalId": "nature-geoscience",
+        "name": "Nature Geoscience",
+        "issn": "1752-0894",
+        "pages": 1,
+        "totalResults": 17,
+        "retrievedCount": 17,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "nature-microbiology",
+        "name": "Nature Microbiology",
+        "issn": "2058-5276",
+        "pages": 1,
+        "totalResults": 19,
+        "retrievedCount": 19,
+        "complete": true,
+        "error": null
+      }
+    ]
+  },
+  "warnings": [
+    "Ecological Indicators 第 1 页获取失败：HTTP 429 Too Many Requests",
+    "Nature Ecology & Evolution 第 1 页获取失败：HTTP 429 Too Many Requests",
+    "Nature Climate Change 第 1 页获取失败：HTTP 429 Too Many Requests",
+    "Global Change Biology 第 1 页获取失败：HTTP 429 Too Many Requests",
+    "New Phytologist 第 1 页获取失败：HTTP 429 Too Many Requests",
+    "Functional Ecology 第 1 页获取失败：HTTP 429 Too Many Requests",
+    "Global Ecology and Biogeography 第 1 页获取失败：HTTP 429 Too Many Requests",
+    "Soil Biology and Biochemistry 第 1 页获取失败：HTTP 429 Too Many Requests",
+    "Nature 第 4 页获取失败：HTTP 429 Too Many Requests",
+    "Science 第 1 页获取失败：HTTP 429 Too Many Requests",
+    "Nature Communications 第 1 页获取失败：HTTP 429 Too Many Requests",
+    "Science Advances 第 1 页获取失败：HTTP 429 Too Many Requests",
+    "Proceedings of the National Academy of Sciences 第 1 页获取失败：HTTP 429 Too Many Requests",
+    "模型不可用：采用规则评分，摘要解读与深读未完成"
+  ],
+  "notes": [],
+  "methodology": {
+    "scoreWeights": {
+      "relevance": 0.35,
+      "transferability": 0.3,
+      "decomposition": 0.2,
+      "frontier": 0.15
+    },
+    "policy": "主线优先；根系分泌物机制参考；可行性待核实；期刊名气不加分；证据不足明确降级。"
+  }
+}

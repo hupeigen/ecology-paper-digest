@@ -1,7 +1,64 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T07:19:00.120Z",
+  "updatedAt": "2026-12-07T07:56:24.360Z",
   "daily": [
+    {
+      "kind": "daily",
+      "criteriaVersion": "ecology-topic-v1",
+      "searchText": "High diversity in grasslands increases temporal stability in arthropod communities and functions 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Biodiversity plant species richness temporal stability arthropod communities grassland herbivory predation arthropod biomass Best practices for handling missing data in autoregressive models of ecological time series 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Modeling and AI Coastal plant invasion establishes cross-ecosystem trophic linkages and may generate ecological trap-like conditions for native mammals 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Ecosystem monitoring Shifts in soil microbial communities mediated by carbon and phosphorus co-limitation along elevations in Hengduan Mountains 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Plant-soil interactions Soil ecology Carotenoid functional groups underpin ecological strategies in phytoplankton 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。",
+      "reportId": "2026-12-07",
+      "date": "2026-12-07",
+      "period": {
+        "from": "2026-11-08",
+        "to": "2026-12-07"
+      },
+      "generatedAt": "2026-12-07T07:53:29.301Z",
+      "paperCount": 5,
+      "title": "生态学高价值论文日报 · 2026-12-07",
+      "path": "daily/2026-12-07.json",
+      "journals": [
+        "Ecology",
+        "Journal of Plant Ecology",
+        "Journal of Ecology"
+      ],
+      "keywords": [
+        "Biodiversity",
+        "plant species richness",
+        "temporal stability",
+        "arthropod communities",
+        "grassland",
+        "herbivory",
+        "predation",
+        "arthropod biomass",
+        "Modeling and AI",
+        "Ecosystem monitoring",
+        "Plant-soil interactions",
+        "Soil ecology"
+      ],
+      "paperDois": [
+        "10.1002/ecy.70655",
+        "10.1002/ecy.70569",
+        "10.1093/jpe/rtag279",
+        "10.1093/jpe/rtag287",
+        "10.1111/1365-2745.70478"
+      ],
+      "warnings": [
+        "Ecological Indicators 第 1 页获取失败：HTTP 429 Too Many Requests",
+        "Nature Ecology & Evolution 第 1 页获取失败：HTTP 429 Too Many Requests",
+        "Nature Climate Change 第 1 页获取失败：HTTP 429 Too Many Requests",
+        "Global Change Biology 第 1 页获取失败：HTTP 429 Too Many Requests",
+        "New Phytologist 第 1 页获取失败：HTTP 429 Too Many Requests",
+        "Functional Ecology 第 1 页获取失败：HTTP 429 Too Many Requests",
+        "Global Ecology and Biogeography 第 1 页获取失败：HTTP 429 Too Many Requests",
+        "Soil Biology and Biochemistry 第 1 页获取失败：HTTP 429 Too Many Requests",
+        "Nature 第 4 页获取失败：HTTP 429 Too Many Requests",
+        "Science 第 1 页获取失败：HTTP 429 Too Many Requests",
+        "Nature Communications 第 1 页获取失败：HTTP 429 Too Many Requests",
+        "Science Advances 第 1 页获取失败：HTTP 429 Too Many Requests",
+        "Proceedings of the National Academy of Sciences 第 1 页获取失败：HTTP 429 Too Many Requests",
+        "模型不可用：采用规则评分，摘要解读与深读未完成"
+      ]
+    },
     {
       "kind": "daily",
       "criteriaVersion": "ecology-topic-v1",
@@ -3606,6 +3663,67 @@
     {
       "kind": "weekly",
       "criteriaVersion": "ecology-topic-v1",
+      "searchText": "Beyond litter quality: Root turnover strategies affect root decomposition via species‐specific soil conditioning 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling litter decomposition soil carbon carbon cycling Recalcitrant Litter Inputs Enhance Soil Carbon Loss by Altering Microbial Attributes During Woody Encroachment in Subtropical Forests 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Soil ecology Modeling and AI litter decomposition soil carbon soil organic carbon Plant size rather than density regulates grassland aboveground productivity responses to drought 贴近分解/森林土壤碳主线；包含干旱或水分变化信号。 Climate change decomposition drought Decadal Cooling Outweighs Warming in Affecting Soil Organic Carbon in Mountain Grasslands 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Climate change decomposition soil organic carbon necromass soil organic matter Long‐Term Organic Substitution Drives Seasonal Divergence of Microbial Carbon Fixation Pathways and Metabolic Efficiency in Paddy Soils 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Carbon cycling Climate change Restoration and management Multi-omics and health soil carbon necromass mineral-associated Global experimental warming reveals divergent reorganization of soil organic carbon fractions driven by magnitude and duration 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Carbon cycling Climate change Modeling and AI soil carbon soil organic carbon mineral-associated RNA ‐directed DNA methylation of two PtrCAld5H promoters regulates syringyl‐monolignol biosynthesis during wood formation 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Resource stoichiometry and acidification, not resource availability, drive ecosystem responses to nutrient enrichment 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Biodiversity Modeling and AI",
+      "reportId": "2026-W49",
+      "date": "2026-12-07",
+      "period": {
+        "from": "2026-11-30",
+        "to": "2026-12-06"
+      },
+      "generatedAt": "2026-12-07T07:55:11.822Z",
+      "paperCount": 8,
+      "title": "生态学高价值论文周报 · 2026-11-30 至 2026-12-06",
+      "path": "weekly/2026-W49.json",
+      "journals": [
+        "Journal of Ecology",
+        "Global Change Biology",
+        "Ecology",
+        "Proceedings of the National Academy of Sciences",
+        "New Phytologist"
+      ],
+      "keywords": [
+        "Carbon cycling",
+        "litter",
+        "decomposition",
+        "soil carbon",
+        "carbon cycling",
+        "Soil ecology",
+        "Modeling and AI",
+        "soil organic carbon",
+        "Climate change",
+        "drought",
+        "necromass",
+        "soil organic matter",
+        "Restoration and management",
+        "Multi-omics and health",
+        "mineral-associated",
+        "Biodiversity"
+      ],
+      "paperDois": [
+        "10.1111/1365-2745.70513",
+        "10.1111/gcb.71228",
+        "10.1002/ecy.70650",
+        "10.1111/gcb.71229",
+        "10.1111/gcb.71215",
+        "10.1073/pnas.2624262123",
+        "10.1111/nph.71797",
+        "10.1002/ecy.70585"
+      ],
+      "warnings": [
+        "Nature Communications 第 1 页获取失败：HTTP 429 Too Many Requests",
+        "Science Advances 第 1 页获取失败：HTTP 429 Too Many Requests",
+        "OpenAlex 批次 1 失败：HTTP 429 Too Many Requests",
+        "公开摘要页 10.1073/pnas.2624262123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2614874123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2623056123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2619010123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/science.aeb5120 失败：HTTP 403 Forbidden",
+        "模型不可用：采用规则评分，摘要解读与深读未完成"
+      ]
+    },
+    {
+      "kind": "weekly",
+      "criteriaVersion": "ecology-topic-v1",
       "searchText": "Vegetation succession redirects microbial carbon metabolism via conserved core CAZyme gene families to enhance soil carbon molecular complexity 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Restoration and management Multi-omics and health decomposition soil carbon soil organic carbon carbon sequestration necromass Shifts in microbial community traits enhance temperature sensitivity of soil organic carbon decomposition in the rhizosphere relative to bulk soil in alpine forests 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Climate change Soil ecology Modeling and AI decomposition soil carbon soil organic carbon A precipitation threshold delineates contrasting controls on global soil pH under nitrogen fertilization 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Ecosystem monitoring Modeling and AI Restoration and management precipitation soil pH nitrogen fertilization soil acidification Climate warming drives vole population collapse by amplifying flea infestation and its physiological costs 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Ecosystem monitoring Multi-omics and health MdEF ‐Tu‐associated translational reprogramming modulates apple disease resistance through the MdGAPC2 –autophagy pathway 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 elongation factor Tu translational reprogramming Valsa mali autophagy ribosomal proteins plant-pathogen interaction polysome profiling translatome Disturbances and climate drive tree elevational shifts 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change drought natural disturbance drought frequency fire insect outbreaks plant disease species redistribution Tree species diversity and three-dimensional canopy structure jointly shape soil bacterial and fungal diversity in mangroves 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Plant-soil interactions Soil ecology Biodiversity Restoration and management mangroves tree species diversity canopy structure Mild spring frost compromise subsequent dehydration tolerance in more tolerant subtropical forestry species 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change drought spring frost autumn drought dehydration tolerance stem water potential stomatal closure non-structural carbohydrates",
       "reportId": "2026-W48",
       "date": "2026-11-30",
@@ -4280,6 +4398,68 @@
     }
   ],
   "monthly": [
+    {
+      "kind": "monthly",
+      "status": "provisional",
+      "criteriaVersion": "ecology-topic-v1",
+      "searchText": "Recalcitrant Litter Inputs Enhance Soil Carbon Loss by Altering Microbial Attributes During Woody Encroachment in Subtropical Forests 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Soil ecology Modeling and AI litter decomposition soil carbon soil organic carbon Plant size rather than density regulates grassland aboveground productivity responses to drought 贴近分解/森林土壤碳主线；包含干旱或水分变化信号。 Climate change decomposition drought Decadal Cooling Outweighs Warming in Affecting Soil Organic Carbon in Mountain Grasslands 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Climate change decomposition soil organic carbon necromass soil organic matter Long‐Term Organic Substitution Drives Seasonal Divergence of Microbial Carbon Fixation Pathways and Metabolic Efficiency in Paddy Soils 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Carbon cycling Climate change Restoration and management Multi-omics and health soil carbon necromass mineral-associated Resource stoichiometry and acidification, not resource availability, drive ecosystem responses to nutrient enrichment 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Biodiversity Modeling and AI",
+      "reportId": "2026-12",
+      "date": "2026-12-07",
+      "period": {
+        "from": "2026-12-01",
+        "to": "2026-12-07"
+      },
+      "generatedAt": "2026-12-07T07:56:24.360Z",
+      "paperCount": 5,
+      "title": "生态论文雷达月度精选 · 2026-12",
+      "path": "monthly/2026-12.json",
+      "journals": [
+        "Global Change Biology",
+        "Ecology"
+      ],
+      "keywords": [
+        "Carbon cycling",
+        "Soil ecology",
+        "Modeling and AI",
+        "litter",
+        "decomposition",
+        "soil carbon",
+        "soil organic carbon",
+        "Climate change",
+        "drought",
+        "necromass",
+        "soil organic matter",
+        "Restoration and management",
+        "Multi-omics and health",
+        "mineral-associated",
+        "Biodiversity"
+      ],
+      "paperDois": [
+        "10.1111/gcb.71228",
+        "10.1002/ecy.70650",
+        "10.1111/gcb.71229",
+        "10.1111/gcb.71215",
+        "10.1002/ecy.70585"
+      ],
+      "warnings": [
+        "Journal of Ecology 第 1 页获取失败：HTTP 429 Too Many Requests",
+        "Ecological Indicators 第 1 页获取失败：HTTP 429 Too Many Requests",
+        "New Phytologist 第 1 页获取失败：HTTP 429 Too Many Requests",
+        "Functional Ecology 第 1 页获取失败：HTTP 429 Too Many Requests",
+        "Global Ecology and Biogeography 第 1 页获取失败：HTTP 429 Too Many Requests",
+        "Soil Biology and Biochemistry 第 1 页获取失败：HTTP 429 Too Many Requests",
+        "Nature Communications 第 2 页获取失败：HTTP 429 Too Many Requests",
+        "Science Advances 第 1 页获取失败：HTTP 429 Too Many Requests",
+        "Proceedings of the National Academy of Sciences 第 1 页获取失败：HTTP 429 Too Many Requests",
+        "Nature Geoscience 第 1 页获取失败：HTTP 429 Too Many Requests",
+        "Nature Microbiology 第 1 页获取失败：HTTP 429 Too Many Requests",
+        "OpenAlex 批次 1 失败：HTTP 429 Too Many Requests",
+        "公开摘要页 10.1126/science.aeb5120 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/science.aeh5214 失败：HTTP 403 Forbidden",
+        "模型不可用：采用规则评分，摘要解读与深读未完成",
+        "模型不可用：深读及候选空白分析未完成"
+      ]
+    },
     {
       "kind": "monthly",
       "status": "archived",
