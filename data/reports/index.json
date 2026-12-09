@@ -1,7 +1,60 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T10:53:59.968Z",
+  "updatedAt": "2026-12-09T11:09:37.152Z",
   "daily": [
+    {
+      "kind": "daily",
+      "criteriaVersion": "ecology-topic-v1",
+      "searchText": "Radiocarbon Evidence That Tree Mycorrhizal Type Modulates Mean Soil Carbon Age Across Depths but Not Organic Matter Fractions 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Plant-soil interactions decomposition soil carbon mineral-associated Dissolved organic carbon production enhances carbon sequestration in a subtropical gyre 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling carbon sequestration Mangrove three-dimensional structural responses to super typhoon disturbances along species and environment gradients 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Biodiversity Restoration and management carbon sequestration Aridity and Herbivory Shape Demographic Benefits of Fungal Endophytes in Cool‐Season Grasses 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Modeling and AI precipitation Do years with extreme precipitation anomalies magnify legacy effects in semi‐arid grassland ecosystems? 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change drought precipitation moisture",
+      "reportId": "2026-12-09",
+      "date": "2026-12-09",
+      "period": {
+        "from": "2026-11-10",
+        "to": "2026-12-09"
+      },
+      "generatedAt": "2026-12-09T11:09:37.152Z",
+      "paperCount": 5,
+      "title": "生态学高价值论文日报 · 2026-12-09",
+      "path": "daily/2026-12-09.json",
+      "journals": [
+        "Ecology Letters",
+        "Nature Communications",
+        "Journal of Plant Ecology",
+        "Journal of Ecology"
+      ],
+      "keywords": [
+        "Carbon cycling",
+        "Plant-soil interactions",
+        "decomposition",
+        "soil carbon",
+        "mineral-associated",
+        "carbon sequestration",
+        "Biodiversity",
+        "Restoration and management",
+        "Climate change",
+        "Modeling and AI",
+        "precipitation",
+        "drought",
+        "moisture"
+      ],
+      "paperDois": [
+        "10.1111/ele.70492",
+        "10.1038/s41467-026-79514-5",
+        "10.1093/jpe/rtag286",
+        "10.1111/ele.70494",
+        "10.1111/1365-2745.70519"
+      ],
+      "warnings": [
+        "Science 第 1 页获取失败：The operation was aborted due to timeout",
+        "Nature Communications 检索达到页数上限，覆盖不完整",
+        "公开摘要页 10.1126/sciadv.aej1024 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2624262123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aei2154 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2616772123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aee6210 失败：HTTP 403 Forbidden",
+        "模型不可用：采用规则评分，摘要解读与深读未完成"
+      ]
+    },
     {
       "kind": "daily",
       "criteriaVersion": "ecology-topic-v1",
