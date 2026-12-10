@@ -1,7 +1,57 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T11:09:37.152Z",
+  "updatedAt": "2026-12-10T14:19:08.860Z",
   "daily": [
+    {
+      "kind": "daily",
+      "criteriaVersion": "ecology-topic-v1",
+      "searchText": "Fine roots and fungal chemistry contribute synergistically to soil carbon accumulation in boreal forests 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Plant-soil interactions decomposition soil carbon necromass soil organic matter Experimental insights into herbaceous community composition under grazing pressure: The role of functional strategies and transgenerational effects 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Restoration and management Root‐associated Nocardioides modulates heterosis during early maize root development 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Soil ecology Multi-omics and health Long‐term tree turnover varies with climate and forest type in European forest reserves 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Modeling and AI drought Persistent drought history in poplar cambium: recurrent CG methylation sites as candidate transannual marks across shoot regeneration 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change drought",
+      "reportId": "2026-12-10",
+      "date": "2026-12-10",
+      "period": {
+        "from": "2026-11-11",
+        "to": "2026-12-10"
+      },
+      "generatedAt": "2026-12-10T14:19:08.860Z",
+      "paperCount": 5,
+      "title": "生态学高价值论文日报 · 2026-12-10",
+      "path": "daily/2026-12-10.json",
+      "journals": [
+        "Functional Ecology",
+        "Journal of Ecology",
+        "New Phytologist"
+      ],
+      "keywords": [
+        "Carbon cycling",
+        "Plant-soil interactions",
+        "decomposition",
+        "soil carbon",
+        "necromass",
+        "soil organic matter",
+        "Restoration and management",
+        "Soil ecology",
+        "Multi-omics and health",
+        "Climate change",
+        "Modeling and AI",
+        "drought"
+      ],
+      "paperDois": [
+        "10.1111/1365-2435.70517",
+        "10.1111/1365-2745.70527",
+        "10.1111/nph.71817",
+        "10.1111/1365-2745.70525",
+        "10.1111/nph.71786"
+      ],
+      "warnings": [
+        "Nature Communications 检索达到页数上限，覆盖不完整",
+        "公开摘要页 10.1126/sciadv.aej1024 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2624262123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aei2154 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2616772123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aee6210 失败：HTTP 403 Forbidden",
+        "模型不可用：采用规则评分，摘要解读与深读未完成"
+      ]
+    },
     {
       "kind": "daily",
       "criteriaVersion": "ecology-topic-v1",
