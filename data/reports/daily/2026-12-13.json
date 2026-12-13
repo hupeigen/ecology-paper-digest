@@ -1,0 +1,784 @@
+{
+  "version": 2,
+  "criteriaVersion": "ecology-topic-v1",
+  "kind": "daily",
+  "reportId": "2026-12-13",
+  "date": "2026-12-13",
+  "period": {
+    "from": "2026-11-14",
+    "to": "2026-12-13"
+  },
+  "generatedAt": "2026-12-13T13:13:36.890Z",
+  "selectionTitle": "生态学高价值论文日报 · 2026-12-13",
+  "paperCount": 5,
+  "papers": [
+    {
+      "rank": 1,
+      "criteriaVersion": "ecology-topic-v1",
+      "scoreReasons": {
+        "relevance": "题目/公开摘要匹配“forest、drought”；仅用于相关性排序，不能据此推断实验细节。",
+        "transferability": "未发现明确匹配信号，不据期刊名气补分。",
+        "decomposition": "题目/公开摘要匹配“interaction”；仅用于相关性排序，不能据此推断实验细节。",
+        "frontier": "未发现明确匹配信号，不据期刊名气补分。"
+      },
+      "evidenceLevel": "abstract",
+      "readingPriority": "机制/方法参考",
+      "feasibility": "待核实：实验周期、设备、场地和经费尚未确认",
+      "selectionTrack": "inspiration",
+      "doi": "10.1073/pnas.2611696123",
+      "title": "Minimally disturbed terrestrial ecosystems continued to function as carbon sinks during 2000–2024",
+      "authors": [
+        {
+          "name": "Cheng Meng",
+          "orcid": "https://orcid.org/0000-0002-9556-9149"
+        },
+        {
+          "name": "Xiangming Xiao",
+          "orcid": "https://orcid.org/0000-0003-0956-7428"
+        },
+        {
+          "name": "Yuan Yao",
+          "orcid": "https://orcid.org/0009-0000-4792-9931"
+        },
+        {
+          "name": "Chenchen Zhang",
+          "orcid": "https://orcid.org/0000-0003-0458-6232"
+        },
+        {
+          "name": "Baihong Pan",
+          "orcid": null
+        },
+        {
+          "name": "Weile Wang",
+          "orcid": null
+        }
+      ],
+      "journal": "Proceedings of the National Academy of Sciences",
+      "publishedAt": "2026-12-10",
+      "articleType": "research",
+      "doiUrl": "https://doi.org/10.1073/pnas.2611696123",
+      "oaUrl": null,
+      "isOpenAccess": false,
+      "keywords": [
+        "Carbon cycling",
+        "Climate change",
+        "Modeling and AI",
+        "drought"
+      ],
+      "valueScores": {
+        "relevance": 25,
+        "transferability": 0,
+        "decomposition": 14,
+        "frontier": 0
+      },
+      "totalScore": 12,
+      "recommendationReason": "跨方向方法参考；与森林分解及土壤碳主线的联系需核实。",
+      "essence": {
+        "problem": "公开摘要可得；当前为规则精选，具体研究问题的中文解读未完成。",
+        "design": "规则未识别到明确方法信号，需阅读原文确认。",
+        "innovation": "前沿评分仅作机制线索提示，创新性尚未通过相关文献核验。",
+        "transferableIdeas": "先核查论文的问题、变量与对照链条；向森林干旱与分解课题迁移须单独验证场地、周期、设备和经费。",
+        "limitations": "仅有题录和公开摘要的规则解读；不推断实验细节或因果，不构成全文深读。",
+        "results": "主要结果的中文核验未完成，请阅读摘要与原文。",
+        "summaryMode": "rules",
+        "evidenceConfidence": "abstract"
+      },
+      "methodSignals": [],
+      "sources": [
+        {
+          "name": "Crossref",
+          "url": "https://api.crossref.org/works/10.1073%2Fpnas.2611696123"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "criteriaVersion": "ecology-topic-v1",
+      "scoreReasons": {
+        "relevance": "题目/公开摘要匹配“forest、drought”；仅用于相关性排序，不能据此推断实验细节。",
+        "transferability": "未发现明确匹配信号，不据期刊名气补分。",
+        "decomposition": "未发现明确匹配信号，不据期刊名气补分。",
+        "frontier": "题目/公开摘要匹配“novel、unclear”；仅为候选机制信号，不能证明文献空白。"
+      },
+      "evidenceLevel": "abstract",
+      "readingPriority": "机制/方法参考",
+      "feasibility": "待核实：实验周期、设备、场地和经费尚未确认",
+      "selectionTrack": "inspiration",
+      "doi": "10.1111/gcb.71213",
+      "title": "Attributing Extreme Forest Drought Stress to Climate Change and Effects of Converting Forests in Germany",
+      "authors": [
+        {
+          "name": "Thirza W. van Laar",
+          "orcid": "https://orcid.org/0000-0002-6229-5014"
+        },
+        {
+          "name": "José Licón‐Saláiz",
+          "orcid": "https://orcid.org/0000-0002-8733-2256"
+        },
+        {
+          "name": "Michel Bechtold",
+          "orcid": "https://orcid.org/0000-0002-8042-9792"
+        },
+        {
+          "name": "Martin Gutsch",
+          "orcid": "https://orcid.org/0000-0001-7109-273X"
+        },
+        {
+          "name": "Fred F. Hattermann",
+          "orcid": null
+        },
+        {
+          "name": "Peter Hoffmann",
+          "orcid": null
+        },
+        {
+          "name": "Mats Nieberg",
+          "orcid": "https://orcid.org/0000-0002-9755-8814"
+        },
+        {
+          "name": "Boris Sakschewski",
+          "orcid": null
+        },
+        {
+          "name": "Simon Treu",
+          "orcid": "https://orcid.org/0000-0002-7001-5983"
+        },
+        {
+          "name": "Jan Volkholz",
+          "orcid": "https://orcid.org/0000-0002-2533-3739"
+        },
+        {
+          "name": "Christopher P. O. Reyer",
+          "orcid": "https://orcid.org/0000-0003-1067-1492"
+        }
+      ],
+      "journal": "Global Change Biology",
+      "publishedAt": "2026-12-09",
+      "articleType": "research",
+      "doiUrl": "https://doi.org/10.1111/gcb.71213",
+      "oaUrl": null,
+      "isOpenAccess": false,
+      "keywords": [
+        "Climate change",
+        "Modeling and AI",
+        "drought"
+      ],
+      "valueScores": {
+        "relevance": 25,
+        "transferability": 0,
+        "decomposition": 0,
+        "frontier": 20
+      },
+      "totalScore": 12,
+      "recommendationReason": "跨方向方法参考；与森林分解及土壤碳主线的联系需核实。",
+      "essence": {
+        "problem": "公开摘要可得；当前为规则精选，具体研究问题的中文解读未完成。",
+        "design": "规则未识别到明确方法信号，需阅读原文确认。",
+        "innovation": "前沿评分仅作机制线索提示，创新性尚未通过相关文献核验。",
+        "transferableIdeas": "先核查论文的问题、变量与对照链条；向森林干旱与分解课题迁移须单独验证场地、周期、设备和经费。",
+        "limitations": "仅有题录和公开摘要的规则解读；不推断实验细节或因果，不构成全文深读。",
+        "results": "主要结果的中文核验未完成，请阅读摘要与原文。",
+        "summaryMode": "rules",
+        "evidenceConfidence": "abstract"
+      },
+      "methodSignals": [
+        "model simulation"
+      ],
+      "sources": [
+        {
+          "name": "Crossref",
+          "url": "https://api.crossref.org/works/10.1111%2Fgcb.71213"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "criteriaVersion": "ecology-topic-v1",
+      "scoreReasons": {
+        "relevance": "未发现明确匹配信号，不据期刊名气补分。",
+        "transferability": "题目/公开摘要匹配“measurement”；具体迁移条件待全文及设备核实。",
+        "decomposition": "题目/公开摘要匹配“hypothes、mechanism”；仅用于相关性排序，不能据此推断实验细节。",
+        "frontier": "题目/公开摘要匹配“mechanism”；仅为候选机制信号，不能证明文献空白。"
+      },
+      "evidenceLevel": "abstract",
+      "readingPriority": "机制/方法参考",
+      "feasibility": "待核实：实验周期、设备、场地和经费尚未确认",
+      "selectionTrack": "inspiration",
+      "doi": "10.1038/s41559-026-03234-8",
+      "title": "Phytoplankton overwintering strategies in the central Arctic Ocean",
+      "authors": [
+        {
+          "name": "Clara J. M. Hoppe",
+          "orcid": "https://orcid.org/0000-0002-2509-0546"
+        },
+        {
+          "name": "Andrew Toseland",
+          "orcid": "https://orcid.org/0000-0002-6513-956X"
+        },
+        {
+          "name": "Oliver Müller",
+          "orcid": "https://orcid.org/0000-0001-5405-052X"
+        },
+        {
+          "name": "Alexandra Kraberg",
+          "orcid": null
+        },
+        {
+          "name": "Kirstin Schulz",
+          "orcid": "https://orcid.org/0000-0001-8404-944X"
+        },
+        {
+          "name": "Benoit Lebreton",
+          "orcid": null
+        },
+        {
+          "name": "Allison A. Fong",
+          "orcid": null
+        },
+        {
+          "name": "Lasse M. Olsen",
+          "orcid": null
+        },
+        {
+          "name": "Anders Torstensson",
+          "orcid": "https://orcid.org/0000-0002-8283-656X"
+        },
+        {
+          "name": "Pauline Snoeijs Leijonmalm",
+          "orcid": "https://orcid.org/0000-0002-4544-2668"
+        },
+        {
+          "name": "Emelia Chamberlain",
+          "orcid": "https://orcid.org/0000-0003-2218-3488"
+        },
+        {
+          "name": "Elise S. Droste",
+          "orcid": "https://orcid.org/0000-0002-3467-0083"
+        },
+        {
+          "name": "John Paul Balmonte",
+          "orcid": "https://orcid.org/0000-0001-5571-4893"
+        },
+        {
+          "name": "Sarah Lena Eggers",
+          "orcid": "https://orcid.org/0000-0001-6094-3201"
+        },
+        {
+          "name": "Katrin Schmidt",
+          "orcid": "https://orcid.org/0000-0002-6488-623X"
+        },
+        {
+          "name": "William Boulton",
+          "orcid": null
+        },
+        {
+          "name": "Boris P. Koch",
+          "orcid": "https://orcid.org/0000-0002-8453-731X"
+        },
+        {
+          "name": "Sebastian Zeppenfeld",
+          "orcid": "https://orcid.org/0000-0003-4622-3181"
+        },
+        {
+          "name": "Rolf Gradinger",
+          "orcid": "https://orcid.org/0000-0001-6035-3957"
+        },
+        {
+          "name": "Katja Metfies",
+          "orcid": "https://orcid.org/0000-0003-3073-8033"
+        },
+        {
+          "name": "Thomas Mock",
+          "orcid": "https://orcid.org/0000-0001-9604-0362"
+        },
+        {
+          "name": "Björn Rost",
+          "orcid": "https://orcid.org/0000-0001-5452-5505"
+        }
+      ],
+      "journal": "Nature Ecology & Evolution",
+      "publishedAt": "2026-12-04",
+      "articleType": "research",
+      "doiUrl": "https://doi.org/10.1038/s41559-026-03234-8",
+      "oaUrl": null,
+      "isOpenAccess": false,
+      "keywords": [
+        "Climate change"
+      ],
+      "valueScores": {
+        "relevance": 0,
+        "transferability": 15,
+        "decomposition": 28,
+        "frontier": 10
+      },
+      "totalScore": 12,
+      "recommendationReason": "跨方向方法参考；与森林分解及土壤碳主线的联系需核实。",
+      "essence": {
+        "problem": "公开摘要可得；当前为规则精选，具体研究问题的中文解读未完成。",
+        "design": "题目/摘要含“measurement”方法信号；不能据此确定处理、对照、实验单位或样本量。",
+        "innovation": "前沿评分仅作机制线索提示，创新性尚未通过相关文献核验。",
+        "transferableIdeas": "先核查论文的问题、变量与对照链条；向森林干旱与分解课题迁移须单独验证场地、周期、设备和经费。",
+        "limitations": "仅有题录和公开摘要的规则解读；不推断实验细节或因果，不构成全文深读。",
+        "results": "主要结果的中文核验未完成，请阅读摘要与原文。",
+        "summaryMode": "rules",
+        "evidenceConfidence": "abstract"
+      },
+      "methodSignals": [],
+      "sources": [
+        {
+          "name": "Crossref",
+          "url": "https://api.crossref.org/works/10.1038%2Fs41559-026-03234-8"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "criteriaVersion": "ecology-topic-v1",
+      "scoreReasons": {
+        "relevance": "未发现明确匹配信号，不据期刊名气补分。",
+        "transferability": "题目/公开摘要匹配“sequencing”；具体迁移条件待全文及设备核实。",
+        "decomposition": "题目/公开摘要匹配“mechanism”；仅用于相关性排序，不能据此推断实验细节。",
+        "frontier": "题目/公开摘要匹配“mechanism、unknown”；仅为候选机制信号，不能证明文献空白。"
+      },
+      "evidenceLevel": "abstract",
+      "readingPriority": "机制/方法参考",
+      "feasibility": "待核实：实验周期、设备、场地和经费尚未确认",
+      "selectionTrack": "inspiration",
+      "doi": "10.1111/nph.71812",
+      "title": "Taxonomic turnover does not disrupt functional potential continuity across generations in seed‐borne microbiota established in seedlings",
+      "authors": [
+        {
+          "name": "Ying Xu",
+          "orcid": null
+        },
+        {
+          "name": "Peng He",
+          "orcid": "https://orcid.org/0000-0002-3966-3157"
+        },
+        {
+          "name": "Tengfei Ma",
+          "orcid": "https://orcid.org/0000-0003-1426-1060"
+        },
+        {
+          "name": "Jianing Wang",
+          "orcid": "https://orcid.org/0009-0000-1020-6211"
+        },
+        {
+          "name": "Ning Ling",
+          "orcid": "https://orcid.org/0000-0003-1250-4073"
+        }
+      ],
+      "journal": "New Phytologist",
+      "publishedAt": "2026-12-04",
+      "articleType": "research",
+      "doiUrl": "https://doi.org/10.1111/nph.71812",
+      "oaUrl": null,
+      "isOpenAccess": false,
+      "keywords": [],
+      "valueScores": {
+        "relevance": 5,
+        "transferability": 15,
+        "decomposition": 14,
+        "frontier": 20
+      },
+      "totalScore": 12,
+      "recommendationReason": "跨方向方法参考；与森林分解及土壤碳主线的联系需核实。",
+      "essence": {
+        "problem": "公开摘要可得；当前为规则精选，具体研究问题的中文解读未完成。",
+        "design": "题目/摘要含“sequencing”方法信号；不能据此确定处理、对照、实验单位或样本量。",
+        "innovation": "前沿评分仅作机制线索提示，创新性尚未通过相关文献核验。",
+        "transferableIdeas": "先核查论文的问题、变量与对照链条；向森林干旱与分解课题迁移须单独验证场地、周期、设备和经费。",
+        "limitations": "仅有题录和公开摘要的规则解读；不推断实验细节或因果，不构成全文深读。",
+        "results": "主要结果的中文核验未完成，请阅读摘要与原文。",
+        "summaryMode": "rules",
+        "evidenceConfidence": "abstract"
+      },
+      "methodSignals": [],
+      "sources": [
+        {
+          "name": "Crossref",
+          "url": "https://api.crossref.org/works/10.1111%2Fnph.71812"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "criteriaVersion": "ecology-topic-v1",
+      "scoreReasons": {
+        "relevance": "未发现明确匹配信号，不据期刊名气补分。",
+        "transferability": "题目/公开摘要匹配“experiment”；具体迁移条件待全文及设备核实。",
+        "decomposition": "题目/公开摘要匹配“mechanism、compare”；仅用于相关性排序，不能据此推断实验细节。",
+        "frontier": "题目/公开摘要匹配“mechanism”；仅为候选机制信号，不能证明文献空白。"
+      },
+      "evidenceLevel": "abstract",
+      "readingPriority": "机制/方法参考",
+      "feasibility": "待核实：实验周期、设备、场地和经费尚未确认",
+      "selectionTrack": "inspiration",
+      "doi": "10.1002/ecy.70602",
+      "title": "Experimental increase in fecundity does not translate into population growth in a migratory songbird",
+      "authors": [
+        {
+          "name": "Sarah D. Mueller",
+          "orcid": "https://orcid.org/0009-0001-8747-6890"
+        },
+        {
+          "name": "Daniel J. Mennill",
+          "orcid": "https://orcid.org/0000-0001-9314-6700"
+        },
+        {
+          "name": "Hayley A. Spina",
+          "orcid": null
+        },
+        {
+          "name": "Sarah L. Dobney",
+          "orcid": null
+        },
+        {
+          "name": "Nathaniel T. Wheelwright",
+          "orcid": null
+        },
+        {
+          "name": "Amy E. M. Newman",
+          "orcid": null
+        },
+        {
+          "name": "Stéphanie M. Doucet",
+          "orcid": null
+        },
+        {
+          "name": "Joseph B. Burant",
+          "orcid": "https://orcid.org/0000-0002-0713-3100"
+        },
+        {
+          "name": "Greg W. Mitchell",
+          "orcid": "https://orcid.org/0000-0002-5009-9024"
+        },
+        {
+          "name": "Bradley K. Woodworth",
+          "orcid": "https://orcid.org/0000-0002-4528-8250"
+        },
+        {
+          "name": "D. Ryan Norris",
+          "orcid": "https://orcid.org/0000-0003-4874-1425"
+        }
+      ],
+      "journal": "Ecology",
+      "publishedAt": "2026-12-02",
+      "articleType": "research",
+      "doiUrl": "https://doi.org/10.1002/ecy.70602",
+      "oaUrl": null,
+      "isOpenAccess": false,
+      "keywords": [
+        "Modeling and AI",
+        "Restoration and management"
+      ],
+      "valueScores": {
+        "relevance": 0,
+        "transferability": 15,
+        "decomposition": 28,
+        "frontier": 10
+      },
+      "totalScore": 12,
+      "recommendationReason": "跨方向方法参考；与森林分解及土壤碳主线的联系需核实。",
+      "essence": {
+        "problem": "公开摘要可得；当前为规则精选，具体研究问题的中文解读未完成。",
+        "design": "题目/摘要含“experiment”方法信号；不能据此确定处理、对照、实验单位或样本量。",
+        "innovation": "前沿评分仅作机制线索提示，创新性尚未通过相关文献核验。",
+        "transferableIdeas": "先核查论文的问题、变量与对照链条；向森林干旱与分解课题迁移须单独验证场地、周期、设备和经费。",
+        "limitations": "仅有题录和公开摘要的规则解读；不推断实验细节或因果，不构成全文深读。",
+        "results": "主要结果的中文核验未完成，请阅读摘要与原文。",
+        "summaryMode": "rules",
+        "evidenceConfidence": "abstract"
+      },
+      "methodSignals": [],
+      "sources": [
+        {
+          "name": "Crossref",
+          "url": "https://api.crossref.org/works/10.1002%2Fecy.70602"
+        }
+      ]
+    }
+  ],
+  "diagnostics": {
+    "kind": "daily",
+    "target": 5,
+    "minimum": 4,
+    "selectedCount": 5,
+    "candidateCount": 250,
+    "coreCandidateCount": 28,
+    "expansionCandidateCount": 222,
+    "expansionUsed": 5,
+    "advisorCount": 0,
+    "reviewCount": 0,
+    "journalCounts": {
+      "pnas": 1,
+      "global-change-biology": 1,
+      "nature-ecology-evolution": 1,
+      "new-phytologist": 1,
+      "ecology": 1
+    },
+    "maxPerJournal": 2,
+    "maxReviews": 1,
+    "budget": {
+      "limit": 12,
+      "attempts": 0,
+      "abstractDois": [],
+      "deepDois": [],
+      "gaps": 0,
+      "exhausted": false
+    },
+    "llmUsed": false,
+    "sourceCandidateCount": 358,
+    "coverage": [
+      {
+        "journalId": "jpe",
+        "name": "Journal of Plant Ecology",
+        "issn": "1752-9921",
+        "pages": 1,
+        "totalResults": 34,
+        "retrievedCount": 34,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "imeta",
+        "name": "iMeta",
+        "issn": "2770-596X",
+        "pages": 1,
+        "totalResults": 17,
+        "retrievedCount": 16,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "green-carbon",
+        "name": "Green Carbon",
+        "issn": "2950-1555",
+        "pages": 1,
+        "totalResults": 3,
+        "retrievedCount": 0,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "pedosphere",
+        "name": "Pedosphere",
+        "issn": "1002-0160",
+        "pages": 1,
+        "totalResults": 20,
+        "retrievedCount": 0,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "eeh",
+        "name": "Eco-Environment & Health",
+        "issn": "2772-9850",
+        "pages": 1,
+        "totalResults": 19,
+        "retrievedCount": 0,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "ecology-letters",
+        "name": "Ecology Letters",
+        "issn": "1461-023X",
+        "pages": 1,
+        "totalResults": 11,
+        "retrievedCount": 9,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "journal-of-ecology",
+        "name": "Journal of Ecology",
+        "issn": "0022-0477",
+        "pages": 1,
+        "totalResults": 19,
+        "retrievedCount": 17,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "ecological-indicators",
+        "name": "Ecological Indicators",
+        "issn": "1470-160X",
+        "pages": 2,
+        "totalResults": 136,
+        "retrievedCount": 0,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "nature-ecology-evolution",
+        "name": "Nature Ecology & Evolution",
+        "issn": "2397-334X",
+        "pages": 1,
+        "totalResults": 22,
+        "retrievedCount": 22,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "nature-climate-change",
+        "name": "Nature Climate Change",
+        "issn": "1758-678X",
+        "pages": 1,
+        "totalResults": 29,
+        "retrievedCount": 29,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "global-change-biology",
+        "name": "Global Change Biology",
+        "issn": "1354-1013",
+        "pages": 1,
+        "totalResults": 29,
+        "retrievedCount": 27,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "new-phytologist",
+        "name": "New Phytologist",
+        "issn": "0028-646X",
+        "pages": 1,
+        "totalResults": 69,
+        "retrievedCount": 64,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "functional-ecology",
+        "name": "Functional Ecology",
+        "issn": "0269-8463",
+        "pages": 1,
+        "totalResults": 19,
+        "retrievedCount": 17,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "geb",
+        "name": "Global Ecology and Biogeography",
+        "issn": "1466-822X",
+        "pages": 1,
+        "totalResults": 14,
+        "retrievedCount": 11,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "soil-biology-biochemistry",
+        "name": "Soil Biology and Biochemistry",
+        "issn": "0038-0717",
+        "pages": 1,
+        "totalResults": 25,
+        "retrievedCount": 0,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "ecology",
+        "name": "Ecology",
+        "issn": "0012-9658",
+        "pages": 1,
+        "totalResults": 17,
+        "retrievedCount": 15,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "nature",
+        "name": "Nature",
+        "issn": "0028-0836",
+        "pages": 5,
+        "totalResults": 408,
+        "retrievedCount": 407,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "science",
+        "name": "Science",
+        "issn": "0036-8075",
+        "pages": 2,
+        "totalResults": 163,
+        "retrievedCount": 160,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "nature-communications",
+        "name": "Nature Communications",
+        "issn": "2041-1723",
+        "pages": 5,
+        "totalResults": 880,
+        "retrievedCount": 500,
+        "complete": false,
+        "error": null
+      },
+      {
+        "journalId": "science-advances",
+        "name": "Science Advances",
+        "issn": "2375-2548",
+        "pages": 4,
+        "totalResults": 330,
+        "retrievedCount": 319,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "pnas",
+        "name": "Proceedings of the National Academy of Sciences",
+        "issn": "0027-8424",
+        "pages": 4,
+        "totalResults": 369,
+        "retrievedCount": 352,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "nature-geoscience",
+        "name": "Nature Geoscience",
+        "issn": "1752-0894",
+        "pages": 1,
+        "totalResults": 15,
+        "retrievedCount": 15,
+        "complete": true,
+        "error": null
+      },
+      {
+        "journalId": "nature-microbiology",
+        "name": "Nature Microbiology",
+        "issn": "2058-5276",
+        "pages": 1,
+        "totalResults": 14,
+        "retrievedCount": 14,
+        "complete": true,
+        "error": null
+      }
+    ]
+  },
+  "warnings": [
+    "Nature Communications 检索达到页数上限，覆盖不完整",
+    "公开摘要页 10.1126/sciadv.aej1024 失败：HTTP 403 Forbidden",
+    "公开摘要页 10.1073/pnas.2624262123 失败：HTTP 403 Forbidden",
+    "公开摘要页 10.1126/sciadv.aei2154 失败：HTTP 403 Forbidden",
+    "公开摘要页 10.1073/pnas.2616772123 失败：HTTP 403 Forbidden",
+    "公开摘要页 10.1073/pnas.2614874123 失败：HTTP 403 Forbidden",
+    "模型不可用：采用规则评分，摘要解读与深读未完成"
+  ],
+  "notes": [],
+  "methodology": {
+    "scoreWeights": {
+      "relevance": 0.35,
+      "transferability": 0.3,
+      "decomposition": 0.2,
+      "frontier": 0.15
+    },
+    "policy": "主线优先；根系分泌物机制参考；可行性待核实；期刊名气不加分；证据不足明确降级。"
+  }
+}

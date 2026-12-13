@@ -1,7 +1,52 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T14:42:06.184Z",
+  "updatedAt": "2026-12-13T13:13:36.890Z",
   "daily": [
+    {
+      "kind": "daily",
+      "criteriaVersion": "ecology-topic-v1",
+      "searchText": "Minimally disturbed terrestrial ecosystems continued to function as carbon sinks during 2000–2024 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Carbon cycling Climate change Modeling and AI drought Attributing Extreme Forest Drought Stress to Climate Change and Effects of Converting Forests in Germany 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Modeling and AI drought Phytoplankton overwintering strategies in the central Arctic Ocean 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Taxonomic turnover does not disrupt functional potential continuity across generations in seed‐borne microbiota established in seedlings 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Experimental increase in fecundity does not translate into population growth in a migratory songbird 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Modeling and AI Restoration and management",
+      "reportId": "2026-12-13",
+      "date": "2026-12-13",
+      "period": {
+        "from": "2026-11-14",
+        "to": "2026-12-13"
+      },
+      "generatedAt": "2026-12-13T13:13:36.890Z",
+      "paperCount": 5,
+      "title": "生态学高价值论文日报 · 2026-12-13",
+      "path": "daily/2026-12-13.json",
+      "journals": [
+        "Proceedings of the National Academy of Sciences",
+        "Global Change Biology",
+        "Nature Ecology & Evolution",
+        "New Phytologist",
+        "Ecology"
+      ],
+      "keywords": [
+        "Carbon cycling",
+        "Climate change",
+        "Modeling and AI",
+        "drought",
+        "Restoration and management"
+      ],
+      "paperDois": [
+        "10.1073/pnas.2611696123",
+        "10.1111/gcb.71213",
+        "10.1038/s41559-026-03234-8",
+        "10.1111/nph.71812",
+        "10.1002/ecy.70602"
+      ],
+      "warnings": [
+        "Nature Communications 检索达到页数上限，覆盖不完整",
+        "公开摘要页 10.1126/sciadv.aej1024 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2624262123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aei2154 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2616772123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2614874123 失败：HTTP 403 Forbidden",
+        "模型不可用：采用规则评分，摘要解读与深读未完成"
+      ]
+    },
     {
       "kind": "daily",
       "criteriaVersion": "ecology-topic-v1",
