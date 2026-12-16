@@ -8,7 +8,7 @@
     "from": "2026-11-17",
     "to": "2026-12-16"
   },
-  "generatedAt": "2026-12-15T19:27:06.254Z",
+  "generatedAt": "2026-12-16T11:43:06.446Z",
   "selectionTitle": "生态学高价值论文日报 · 2026-12-16",
   "paperCount": 5,
   "papers": [
@@ -141,11 +141,17 @@
       "publishedAt": "2026-12-15",
       "articleType": "research",
       "doiUrl": "https://doi.org/10.1038/s41467-026-80478-9",
-      "oaUrl": null,
-      "isOpenAccess": false,
+      "oaUrl": "https://www.nature.com/articles/s41467-026-80478-9.pdf",
+      "isOpenAccess": true,
       "keywords": [
         "Restoration and management",
-        "deadwood"
+        "deadwood",
+        "soil fungal diversity",
+        "forest structural heterogeneity",
+        "canopy openness",
+        "forest gaps",
+        "dead wood",
+        "microclimate"
       ],
       "valueScores": {
         "relevance": 65,
@@ -170,6 +176,10 @@
         {
           "name": "Crossref",
           "url": "https://api.crossref.org/works/10.1038%2Fs41467-026-80478-9"
+        },
+        {
+          "name": "OpenAlex",
+          "url": "https://openalex.org/W4413940045"
         }
       ]
     },
@@ -226,8 +236,8 @@
       "publishedAt": "2026-12-15",
       "articleType": "research",
       "doiUrl": "https://doi.org/10.1111/gcb.71253",
-      "oaUrl": null,
-      "isOpenAccess": false,
+      "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/gcb.71253",
+      "isOpenAccess": true,
       "keywords": [
         "Carbon cycling",
         "Climate change",
@@ -264,6 +274,10 @@
         {
           "name": "Crossref",
           "url": "https://api.crossref.org/works/10.1111%2Fgcb.71253"
+        },
+        {
+          "name": "OpenAlex",
+          "url": "https://openalex.org/W7252491315"
         }
       ]
     },
@@ -328,7 +342,7 @@
       "publishedAt": "2026-12-15",
       "articleType": "research",
       "doiUrl": "https://doi.org/10.1038/s41467-026-80386-y",
-      "oaUrl": "https://doi.org/10.1038/s41467-026-80386-y",
+      "oaUrl": "https://www.nature.com/articles/s41467-026-80386-y_reference.pdf",
       "isOpenAccess": true,
       "keywords": [
         "Carbon cycling",
@@ -418,7 +432,10 @@
         "Soil ecology",
         "Restoration and management",
         "Multi-omics and health",
-        "soil organic carbon"
+        "soil organic carbon",
+        "rhizosphere effect",
+        "soil nitrogen cycling",
+        "microbial community structure"
       ],
       "valueScores": {
         "relevance": 30,
@@ -443,6 +460,10 @@
         {
           "name": "Crossref",
           "url": "https://api.crossref.org/works/10.1111%2Fnph.71837"
+        },
+        {
+          "name": "OpenAlex",
+          "url": "https://openalex.org/W7252434458"
         }
       ]
     },
@@ -538,9 +559,9 @@
     "target": 5,
     "minimum": 4,
     "selectedCount": 5,
-    "candidateCount": 264,
+    "candidateCount": 280,
     "coreCandidateCount": 32,
-    "expansionCandidateCount": 232,
+    "expansionCandidateCount": 248,
     "expansionUsed": 5,
     "advisorCount": 0,
     "reviewCount": 0,
@@ -560,7 +581,7 @@
       "exhausted": false
     },
     "llmUsed": false,
-    "sourceCandidateCount": 376,
+    "sourceCandidateCount": 392,
     "coverage": [
       {
         "journalId": "jpe",
@@ -647,8 +668,8 @@
         "name": "Nature Ecology & Evolution",
         "issn": "2397-334X",
         "pages": 1,
-        "totalResults": 24,
-        "retrievedCount": 24,
+        "totalResults": 27,
+        "retrievedCount": 27,
         "complete": true,
         "error": null
       },
@@ -657,8 +678,8 @@
         "name": "Nature Climate Change",
         "issn": "1758-678X",
         "pages": 1,
-        "totalResults": 28,
-        "retrievedCount": 28,
+        "totalResults": 30,
+        "retrievedCount": 30,
         "complete": true,
         "error": null
       },
@@ -677,8 +698,8 @@
         "name": "New Phytologist",
         "issn": "0028-646X",
         "pages": 1,
-        "totalResults": 69,
-        "retrievedCount": 64,
+        "totalResults": 73,
+        "retrievedCount": 68,
         "complete": true,
         "error": null
       },
@@ -687,8 +708,8 @@
         "name": "Functional Ecology",
         "issn": "0269-8463",
         "pages": 1,
-        "totalResults": 22,
-        "retrievedCount": 20,
+        "totalResults": 25,
+        "retrievedCount": 23,
         "complete": true,
         "error": null
       },
@@ -707,7 +728,7 @@
         "name": "Soil Biology and Biochemistry",
         "issn": "0038-0717",
         "pages": 1,
-        "totalResults": 24,
+        "totalResults": 25,
         "retrievedCount": 0,
         "complete": true,
         "error": null
@@ -717,8 +738,8 @@
         "name": "Ecology",
         "issn": "0012-9658",
         "pages": 1,
-        "totalResults": 18,
-        "retrievedCount": 16,
+        "totalResults": 19,
+        "retrievedCount": 17,
         "complete": true,
         "error": null
       },
@@ -727,8 +748,8 @@
         "name": "Nature",
         "issn": "0028-0836",
         "pages": 5,
-        "totalResults": 421,
-        "retrievedCount": 417,
+        "totalResults": 424,
+        "retrievedCount": 421,
         "complete": true,
         "error": null
       },
@@ -747,7 +768,7 @@
         "name": "Nature Communications",
         "issn": "2041-1723",
         "pages": 5,
-        "totalResults": 923,
+        "totalResults": 957,
         "retrievedCount": 500,
         "complete": false,
         "error": null
@@ -768,7 +789,7 @@
         "issn": "0027-8424",
         "pages": 4,
         "totalResults": 380,
-        "retrievedCount": 362,
+        "retrievedCount": 361,
         "complete": true,
         "error": null
       },
@@ -787,8 +808,8 @@
         "name": "Nature Microbiology",
         "issn": "2058-5276",
         "pages": 1,
-        "totalResults": 13,
-        "retrievedCount": 13,
+        "totalResults": 16,
+        "retrievedCount": 16,
         "complete": true,
         "error": null
       }

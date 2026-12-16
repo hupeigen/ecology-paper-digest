@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T19:27:06.254Z",
+  "updatedAt": "2026-12-16T11:43:06.446Z",
   "daily": [
     {
       "kind": "daily",
       "criteriaVersion": "ecology-topic-v1",
-      "searchText": "Enhancing forest heterogeneity increases soil fungal diversity with variable responses among major functional groups 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Restoration and management deadwood Solar Arrays Alter Grassland Soil Organic Carbon Fractions After 14 Years 贴近分解/森林土壤碳主线；包含干旱或水分变化信号。 Carbon cycling Climate change Plant-soil interactions Modeling and AI Restoration and management litter decomposition soil carbon soil organic carbon precipitation moisture Light and interception capacity shape ecosystem light use efficiency globally 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Modeling and AI carbon sequestration carbon cycle light interception leaf chlorophyll content canopy structure climate gradients Global evidence for divergent responses of structure and function in soil nitrogen‐cycling microbiomes to rhizosphere effects 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Carbon cycling Soil ecology Restoration and management Multi-omics and health soil organic carbon Geochemical and Biological Controls on Soil Phosphorus Availability Shift Across Forests 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。",
+      "searchText": "Enhancing forest heterogeneity increases soil fungal diversity with variable responses among major functional groups 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Restoration and management deadwood soil fungal diversity forest structural heterogeneity canopy openness forest gaps dead wood microclimate Solar Arrays Alter Grassland Soil Organic Carbon Fractions After 14 Years 贴近分解/森林土壤碳主线；包含干旱或水分变化信号。 Carbon cycling Climate change Plant-soil interactions Modeling and AI Restoration and management litter decomposition soil carbon soil organic carbon precipitation moisture Light and interception capacity shape ecosystem light use efficiency globally 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Modeling and AI carbon sequestration carbon cycle light interception leaf chlorophyll content canopy structure climate gradients Global evidence for divergent responses of structure and function in soil nitrogen‐cycling microbiomes to rhizosphere effects 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Carbon cycling Soil ecology Restoration and management Multi-omics and health soil organic carbon rhizosphere effect soil nitrogen cycling microbial community structure Geochemical and Biological Controls on Soil Phosphorus Availability Shift Across Forests 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。",
       "reportId": "2026-12-16",
       "date": "2026-12-16",
       "period": {
         "from": "2026-11-17",
         "to": "2026-12-16"
       },
-      "generatedAt": "2026-12-15T19:27:06.254Z",
+      "generatedAt": "2026-12-16T11:43:06.446Z",
       "paperCount": 5,
       "title": "生态学高价值论文日报 · 2026-12-16",
       "path": "daily/2026-12-16.json",
@@ -24,6 +24,12 @@
       "keywords": [
         "Restoration and management",
         "deadwood",
+        "soil fungal diversity",
+        "forest structural heterogeneity",
+        "canopy openness",
+        "forest gaps",
+        "dead wood",
+        "microclimate",
         "Carbon cycling",
         "Climate change",
         "Plant-soil interactions",
@@ -35,13 +41,7 @@
         "precipitation",
         "moisture",
         "carbon sequestration",
-        "carbon cycle",
-        "light interception",
-        "leaf chlorophyll content",
-        "canopy structure",
-        "climate gradients",
-        "Soil ecology",
-        "Multi-omics and health"
+        "carbon cycle"
       ],
       "paperDois": [
         "10.1038/s41467-026-80478-9",
