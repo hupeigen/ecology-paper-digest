@@ -1,7 +1,55 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T11:43:06.446Z",
+  "updatedAt": "2026-12-17T05:40:53.390Z",
   "daily": [
+    {
+      "kind": "daily",
+      "criteriaVersion": "ecology-topic-v1",
+      "searchText": "Epiphytic tank bromeliads increase soil microbial activity by enriching throughfall with nutrients and bacteria 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Soil ecology Ecosystem monitoring Modeling and AI soil carbon Water and starch modulate interspecific variation in spring phenology of Picea species: Insights from a common garden experiment 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Modeling and AI Restoration and management Soil pH-induced microbial community assembly mediates carbon stability along vegetation succession 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Carbon cycling Soil ecology Biodiversity Modeling and AI Restoration and management soil organic carbon carbon stability mineral-associated Mowing combined with elevated soil water content is conducive to reduce nitrogen reallocation during regrowth of a sedge in a subtropical floodplain wetland 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 The ARID ‐ HMG protein CsFS2 regulates cucumber fruit elongation in association with ethylene and auxin 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。",
+      "reportId": "2026-12-17",
+      "date": "2026-12-17",
+      "period": {
+        "from": "2026-11-18",
+        "to": "2026-12-17"
+      },
+      "generatedAt": "2026-12-17T05:40:53.390Z",
+      "paperCount": 5,
+      "title": "生态学高价值论文日报 · 2026-12-17",
+      "path": "daily/2026-12-17.json",
+      "journals": [
+        "Ecology",
+        "Functional Ecology",
+        "Journal of Plant Ecology",
+        "New Phytologist"
+      ],
+      "keywords": [
+        "Carbon cycling",
+        "Soil ecology",
+        "Ecosystem monitoring",
+        "Modeling and AI",
+        "soil carbon",
+        "Climate change",
+        "Restoration and management",
+        "Biodiversity",
+        "soil organic carbon",
+        "carbon stability",
+        "mineral-associated"
+      ],
+      "paperDois": [
+        "10.1002/ecy.70657",
+        "10.1111/1365-2435.70524",
+        "10.1093/jpe/rtag309",
+        "10.1111/1365-2435.70522",
+        "10.1111/nph.71838"
+      ],
+      "warnings": [
+        "Nature Communications 检索达到页数上限，覆盖不完整",
+        "公开摘要页 10.1126/sciadv.aej1024 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2624262123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aei2154 失败：HTTP 403 Forbidden",
+        "模型不可用：采用规则评分，摘要解读与深读未完成"
+      ]
+    },
     {
       "kind": "daily",
       "criteriaVersion": "ecology-topic-v1",
