@@ -1,7 +1,59 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T05:40:53.390Z",
+  "updatedAt": "2026-12-18T05:07:08.740Z",
   "daily": [
+    {
+      "kind": "daily",
+      "criteriaVersion": "ecology-topic-v1",
+      "searchText": "Plant Phenolic Trait Regimes Mediate Contrasting Peatland Carbon Responses to Drying 贴近分解/森林土壤碳主线；包含干旱或水分变化信号。 Carbon cycling Climate change Modeling and AI decomposition soil carbon drought drying Alterations of fungal and bacterial necromass after 15-year manipulative litter treatments in a temperate forest 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling litter soil carbon soil organic carbon necromass Mature compost outperforms raw residues in alleviating saline‐alkali stress by driving soil carbon retention and the assembly of functional microbiomes 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Soil ecology Biodiversity Restoration and management Multi-omics and health decomposition soil carbon soil organic carbon Biodegradable microplastics differentially affect plant biomass, soil nitrogen availability, and microbial responses under native and invasive Alternanthera congener systems 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Carbon cycling Soil ecology soil organic carbon Simulated drought regimes reveal stronger effects of water amount than watering frequency on functional strategies of a perennial grass 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change drought precipitation",
+      "reportId": "2026-12-18",
+      "date": "2026-12-18",
+      "period": {
+        "from": "2026-11-19",
+        "to": "2026-12-18"
+      },
+      "generatedAt": "2026-12-18T05:07:08.740Z",
+      "paperCount": 5,
+      "title": "生态学高价值论文日报 · 2026-12-18",
+      "path": "daily/2026-12-18.json",
+      "journals": [
+        "Global Change Biology",
+        "Journal of Plant Ecology",
+        "New Phytologist",
+        "Journal of Ecology"
+      ],
+      "keywords": [
+        "Carbon cycling",
+        "Climate change",
+        "Modeling and AI",
+        "decomposition",
+        "soil carbon",
+        "drought",
+        "drying",
+        "litter",
+        "soil organic carbon",
+        "necromass",
+        "Soil ecology",
+        "Biodiversity",
+        "Restoration and management",
+        "Multi-omics and health",
+        "precipitation"
+      ],
+      "paperDois": [
+        "10.1111/gcb.71235",
+        "10.1093/jpe/rtag319",
+        "10.1111/nph.71852",
+        "10.1093/jpe/rtag318",
+        "10.1111/1365-2745.70532"
+      ],
+      "warnings": [
+        "Nature Communications 检索达到页数上限，覆盖不完整",
+        "公开摘要页 10.1126/sciadv.aej1024 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2624262123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aei2154 失败：HTTP 403 Forbidden",
+        "模型不可用：采用规则评分，摘要解读与深读未完成"
+      ]
+    },
     {
       "kind": "daily",
       "criteriaVersion": "ecology-topic-v1",
