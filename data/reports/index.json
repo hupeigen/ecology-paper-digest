@@ -1,7 +1,53 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T05:22:45.612Z",
+  "updatedAt": "2026-12-22T06:40:06.523Z",
   "daily": [
+    {
+      "kind": "daily",
+      "criteriaVersion": "ecology-topic-v1",
+      "searchText": "500-year forest fire history in Sweden reveals significant and nonmonotonic relationships to population density and precipitation 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Ecosystem monitoring Modeling and AI precipitation Multiple Herbivore‐Induced Defenses Vary in Timing but Confer Sustained Resistance in Experimental Plant Populations 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 decay Acclimation to drought and warming reduces heatwave‐induced leaf stress and damage response in European tree species 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change drought Urban Heat Islands Relax Cold Constraints on Invasive Tropical Ectotherms Towards Poleward Range Limits 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Modeling and AI ZmARF4 mediates auxin signaling to lignin biosynthesis via direct regulation of ZmPER64 expression 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。",
+      "reportId": "2026-12-22",
+      "date": "2026-12-22",
+      "period": {
+        "from": "2026-11-23",
+        "to": "2026-12-22"
+      },
+      "generatedAt": "2026-12-22T06:40:06.523Z",
+      "paperCount": 5,
+      "title": "生态学高价值论文日报 · 2026-12-22",
+      "path": "daily/2026-12-22.json",
+      "journals": [
+        "Proceedings of the National Academy of Sciences",
+        "Ecology",
+        "New Phytologist",
+        "Global Change Biology"
+      ],
+      "keywords": [
+        "Climate change",
+        "Ecosystem monitoring",
+        "Modeling and AI",
+        "precipitation",
+        "decay",
+        "drought"
+      ],
+      "paperDois": [
+        "10.1073/pnas.2623742123",
+        "10.1002/ecy.70671",
+        "10.1111/nph.71844",
+        "10.1111/gcb.71243",
+        "10.1111/nph.71835"
+      ],
+      "warnings": [
+        "Ecology Letters 第 1 页获取失败：The operation was aborted due to timeout",
+        "Nature Communications 检索达到页数上限，覆盖不完整",
+        "Science Advances 第 1 页获取失败：The operation was aborted due to timeout",
+        "公开摘要页 10.1073/pnas.2624262123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2614874123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2623742123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2532582123 失败：HTTP 403 Forbidden",
+        "模型不可用：采用规则评分，摘要解读与深读未完成"
+      ]
+    },
     {
       "kind": "daily",
       "criteriaVersion": "ecology-topic-v1",
