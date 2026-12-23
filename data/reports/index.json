@@ -1,7 +1,59 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T06:40:06.523Z",
+  "updatedAt": "2026-12-23T05:57:31.905Z",
   "daily": [
+    {
+      "kind": "daily",
+      "criteriaVersion": "ecology-topic-v1",
+      "searchText": "Consumer–Resource Dynamics of Populations and Individuals: Field Tests of the Abundance–Occupancy Relationship 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Modeling and AI Parasitism‐induced changes to bumble bee foraging can drive evolution of phytochemical phenotype in a forage plant 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 North American forest dieback simulated in response to mid-Holocene spring and summer drying 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Modeling and AI drying moisture Lower Fecundity of European and North American Tree Species in the Cold Region of Their Range 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Modeling and AI drought moisture Model-based analyses of chimpanzee prey pursuit behavior in 3D virtual environments 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Modeling and AI",
+      "reportId": "2026-12-23",
+      "date": "2026-12-23",
+      "period": {
+        "from": "2026-11-24",
+        "to": "2026-12-23"
+      },
+      "generatedAt": "2026-12-23T05:57:31.905Z",
+      "paperCount": 5,
+      "title": "生态学高价值论文日报 · 2026-12-23",
+      "path": "daily/2026-12-23.json",
+      "journals": [
+        "Ecology",
+        "Proceedings of the National Academy of Sciences",
+        "Global Ecology and Biogeography"
+      ],
+      "keywords": [
+        "Modeling and AI",
+        "Climate change",
+        "drying",
+        "moisture",
+        "drought"
+      ],
+      "paperDois": [
+        "10.1002/ecy.70666",
+        "10.1002/ecy.70652",
+        "10.1073/pnas.2616010123",
+        "10.1111/geb.70360",
+        "10.1073/pnas.2527985123"
+      ],
+      "warnings": [
+        "iMeta 第 1 页获取失败：The operation was aborted due to timeout",
+        "Eco-Environment & Health 第 1 页获取失败：The operation was aborted due to timeout",
+        "Journal of Ecology 第 1 页获取失败：The operation was aborted due to timeout",
+        "Ecological Indicators 第 2 页获取失败：The operation was aborted due to timeout",
+        "New Phytologist 第 1 页获取失败：The operation was aborted due to timeout",
+        "Soil Biology and Biochemistry 第 1 页获取失败：The operation was aborted due to timeout",
+        "Nature 第 1 页获取失败：The operation was aborted due to timeout",
+        "Nature Communications 第 1 页获取失败：The operation was aborted due to timeout",
+        "Science Advances 第 2 页获取失败：The operation was aborted due to timeout",
+        "公开摘要页 10.1073/pnas.2624262123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2614874123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2623742123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2532582123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aeh4781 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aej1957 失败：HTTP 403 Forbidden",
+        "模型不可用：采用规则评分，摘要解读与深读未完成"
+      ]
+    },
     {
       "kind": "daily",
       "criteriaVersion": "ecology-topic-v1",
