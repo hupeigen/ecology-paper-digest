@@ -1,7 +1,56 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T05:57:31.905Z",
+  "updatedAt": "2026-12-24T06:01:05.646Z",
   "daily": [
+    {
+      "kind": "daily",
+      "criteriaVersion": "ecology-topic-v1",
+      "searchText": "Tree mortality increases with temperature across elevation gradients of Neotropical mountain forests 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Modeling and AI Restoration and management precipitation tree mortality elevation gradient plant functional traits soil fertility Abrupt Change in Alpine Grasslands Linked to Precipitation 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change precipitation Deep soil water as a dominant source for spruce water uptake in a subalpine forest: evidence from multiyear isotope data 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change drought precipitation Moderately labile phosphorus links grazing-induced soil phosphorus redistribution with plant phosphorus-acquisition strategies and productivity in a semiarid grassland 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Plant-soil interactions Modeling and AI The role of predator kairomones in restructuring the microbiota across generations in Brachionus calyciflorus 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。",
+      "reportId": "2026-12-24",
+      "date": "2026-12-24",
+      "period": {
+        "from": "2026-11-25",
+        "to": "2026-12-24"
+      },
+      "generatedAt": "2026-12-24T06:01:05.646Z",
+      "paperCount": 5,
+      "title": "生态学高价值论文日报 · 2026-12-24",
+      "path": "daily/2026-12-24.json",
+      "journals": [
+        "Nature Communications",
+        "Ecology",
+        "New Phytologist",
+        "Journal of Plant Ecology"
+      ],
+      "keywords": [
+        "Climate change",
+        "Modeling and AI",
+        "Restoration and management",
+        "precipitation",
+        "tree mortality",
+        "elevation gradient",
+        "plant functional traits",
+        "soil fertility",
+        "drought",
+        "Plant-soil interactions"
+      ],
+      "paperDois": [
+        "10.1038/s41467-026-80326-w",
+        "10.1002/ecy.70660",
+        "10.1111/nph.71873",
+        "10.1093/jpe/rtag310",
+        "10.1002/ecy.70637"
+      ],
+      "warnings": [
+        "Nature Climate Change 第 1 页获取失败：The operation was aborted due to timeout",
+        "Nature Communications 检索达到页数上限，覆盖不完整",
+        "Proceedings of the National Academy of Sciences 第 2 页获取失败：The operation was aborted due to timeout",
+        "公开摘要页 10.1126/sciadv.aej1024 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aei2154 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2623742123 失败：HTTP 403 Forbidden",
+        "模型不可用：采用规则评分，摘要解读与深读未完成"
+      ]
+    },
     {
       "kind": "daily",
       "criteriaVersion": "ecology-topic-v1",
