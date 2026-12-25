@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T06:01:05.646Z",
+  "updatedAt": "2026-12-25T05:54:55.233Z",
   "daily": [
+    {
+      "kind": "daily",
+      "criteriaVersion": "ecology-topic-v1",
+      "searchText": "Logging type drives distinct community assembly mechanisms in tropical rainforests 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Soil ecology Biodiversity Modeling and AI carbon cycling Ecosystem feedbacks constrain carbon dioxide removal via enhanced rock weathering in early reforestation 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Carbon cycling Agricultural carbon sequestration lowers climate mitigation costs but yields uneven economic benefits 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Carbon cycling Ecosystem monitoring Modeling and AI Restoration and management soil carbon carbon sequestration CNGC10 restricts HKT1 transport activity to coordinate root‐to‐shoot sodium partitioning 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Combined negative effects of simultaneous perturbations on grassland functionality 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Biodiversity drought",
+      "reportId": "2026-12-25",
+      "date": "2026-12-25",
+      "period": {
+        "from": "2026-11-26",
+        "to": "2026-12-25"
+      },
+      "generatedAt": "2026-12-25T05:54:55.233Z",
+      "paperCount": 5,
+      "title": "生态学高价值论文日报 · 2026-12-25",
+      "path": "daily/2026-12-25.json",
+      "journals": [
+        "Journal of Plant Ecology",
+        "Nature Communications",
+        "New Phytologist",
+        "Journal of Ecology"
+      ],
+      "keywords": [
+        "Soil ecology",
+        "Biodiversity",
+        "Modeling and AI",
+        "carbon cycling",
+        "Carbon cycling",
+        "Ecosystem monitoring",
+        "Restoration and management",
+        "soil carbon",
+        "carbon sequestration",
+        "Climate change",
+        "drought"
+      ],
+      "paperDois": [
+        "10.1093/jpe/rtag321",
+        "10.1038/s41467-026-81136-w",
+        "10.1038/s41467-026-80592-8",
+        "10.1111/nph.71847",
+        "10.1111/1365-2745.70523"
+      ],
+      "warnings": [
+        "iMeta 第 1 页获取失败：The operation was aborted due to timeout",
+        "Ecological Indicators 第 1 页获取失败：The operation was aborted due to timeout",
+        "Functional Ecology 第 1 页获取失败：The operation was aborted due to timeout",
+        "Nature Communications 第 4 页获取失败：The operation was aborted due to timeout",
+        "Science Advances 第 2 页获取失败：The operation was aborted due to timeout",
+        "公开摘要页 10.1073/pnas.2624262123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2614874123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2623742123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2532582123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1038/s41467-026-80337-7 失败：HTTP 503 Backend is unhealthy",
+        "模型不可用：采用规则评分，摘要解读与深读未完成"
+      ]
+    },
     {
       "kind": "daily",
       "criteriaVersion": "ecology-topic-v1",
