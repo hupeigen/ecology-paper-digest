@@ -1,7 +1,53 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T05:54:55.233Z",
+  "updatedAt": "2026-12-26T05:46:58.195Z",
   "daily": [
+    {
+      "kind": "daily",
+      "criteriaVersion": "ecology-topic-v1",
+      "searchText": "Dynamics of tree‐mediated methane fluxes by Ulmus americana and Salix nigra saplings exposed to short‐term flooding 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 The cryosphere beyond a planetary safe operating space 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Direct and Diffuse Cross‐Kingdom Interactions in Plant Microbiome Assembly 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Soil ecology Multi-omics and health Time-resolved metagenomics reveals microbiome–resistome crosstalk and population-genomic turnover in a One Health ecosystem 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Multi-omics and health Environmental bacteria link green schoolyards to better child well-being and fewer allergy symptoms 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Biodiversity Multi-omics and health",
+      "reportId": "2026-12-26",
+      "date": "2026-12-26",
+      "period": {
+        "from": "2026-11-27",
+        "to": "2026-12-26"
+      },
+      "generatedAt": "2026-12-26T05:46:58.195Z",
+      "paperCount": 5,
+      "title": "生态学高价值论文日报 · 2026-12-26",
+      "path": "daily/2026-12-26.json",
+      "journals": [
+        "New Phytologist",
+        "Science",
+        "Ecology",
+        "Proceedings of the National Academy of Sciences",
+        "Nature Communications"
+      ],
+      "keywords": [
+        "Soil ecology",
+        "Multi-omics and health",
+        "Biodiversity"
+      ],
+      "paperDois": [
+        "10.1111/nph.71868",
+        "10.1126/science.aef5636",
+        "10.1002/ecy.70667",
+        "10.1073/pnas.2619915123",
+        "10.1038/s41467-026-80318-w"
+      ],
+      "warnings": [
+        "Journal of Plant Ecology 第 1 页获取失败：The operation was aborted due to timeout",
+        "Nature Communications 检索达到页数上限，覆盖不完整",
+        "公开摘要页 10.1038/s41467-026-80386-y 失败：HTTP 503 Backend is unhealthy",
+        "公开摘要页 10.1126/sciadv.aej1024 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2624262123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aei2154 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2614874123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2623742123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2532582123 失败：HTTP 403 Forbidden",
+        "模型不可用：采用规则评分，摘要解读与深读未完成"
+      ]
+    },
     {
       "kind": "daily",
       "criteriaVersion": "ecology-topic-v1",
