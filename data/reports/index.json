@@ -1,7 +1,51 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T05:46:58.195Z",
+  "updatedAt": "2026-12-27T05:35:13.611Z",
   "daily": [
+    {
+      "kind": "daily",
+      "criteriaVersion": "ecology-topic-v1",
+      "searchText": "A Cyclic and Predictable Cue Intricately Affects the Exploration–Exploitation Trade‐Off—The Moon's Phase Effect on Wild Gerbils 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Warming alters resistance and tolerance to vertebrate herbivory across island and mainland plant lineages 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Host Specificity Differentially Structures Realized AM and EcM Tree–Fungal Associations Across Forests 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Plant-soil interactions Modeling and AI Nitrogen addition strengthens aboveground biomass responses across an experimental precipitation gradient in a temperate desert steppe 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Biodiversity precipitation Partner fidelity with root symbionts impacts plant performance in the face of changing above‐ and below‐ground community context 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Soil ecology",
+      "reportId": "2026-12-27",
+      "date": "2026-12-27",
+      "period": {
+        "from": "2026-11-28",
+        "to": "2026-12-27"
+      },
+      "generatedAt": "2026-12-27T05:35:13.611Z",
+      "paperCount": 5,
+      "title": "生态学高价值论文日报 · 2026-12-27",
+      "path": "daily/2026-12-27.json",
+      "journals": [
+        "Ecology",
+        "Journal of Ecology",
+        "Global Ecology and Biogeography",
+        "Journal of Plant Ecology"
+      ],
+      "keywords": [
+        "Climate change",
+        "Plant-soil interactions",
+        "Modeling and AI",
+        "Biodiversity",
+        "precipitation",
+        "Soil ecology"
+      ],
+      "paperDois": [
+        "10.1002/ecy.70679",
+        "10.1111/1365-2745.70542",
+        "10.1111/geb.70374",
+        "10.1093/jpe/rtag314",
+        "10.1111/1365-2745.70536"
+      ],
+      "warnings": [
+        "Nature Communications 检索达到页数上限，覆盖不完整",
+        "公开摘要页 10.1038/s41467-026-80386-y 失败：HTTP 503 Backend is unhealthy",
+        "公开摘要页 10.1126/sciadv.aej1024 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2624262123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2614874123 失败：HTTP 403 Forbidden",
+        "模型不可用：采用规则评分，摘要解读与深读未完成"
+      ]
+    },
     {
       "kind": "daily",
       "criteriaVersion": "ecology-topic-v1",
