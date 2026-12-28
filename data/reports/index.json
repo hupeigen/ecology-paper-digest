@@ -1,7 +1,64 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T05:35:13.611Z",
+  "updatedAt": "2026-12-28T06:22:38.257Z",
   "daily": [
+    {
+      "kind": "daily",
+      "criteriaVersion": "ecology-topic-v1",
+      "searchText": "LOX4 links EXECUTER1 to JA biosynthesis to promote singlet oxygen‐mediated Alternaria alternata pathogenicity in Arabidopsis 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Uncovering global patterns in the allocation of gross primary productivity to net rhizodeposition 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Carbon cycling Plant-soil interactions Modeling and AI soil organic carbon mineral-associated Elevational divergence in herbivory among subtropical trees: linking intraspecific trait variation and environmental responses 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Variable precipitation interacts with land‐use change to affect the diversity and composition of native bee assemblages 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Biodiversity Ecosystem monitoring Modeling and AI drought precipitation Leaf Photosynthetic, Structural, and Nutrient Trait Variation in Tropical Forest Trees Exposed to Long‐Term Naturally Elevated CO 2 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Modeling and AI",
+      "reportId": "2026-12-28",
+      "date": "2026-12-28",
+      "period": {
+        "from": "2026-11-29",
+        "to": "2026-12-28"
+      },
+      "generatedAt": "2026-12-28T06:10:39.547Z",
+      "paperCount": 5,
+      "title": "生态学高价值论文日报 · 2026-12-28",
+      "path": "daily/2026-12-28.json",
+      "journals": [
+        "New Phytologist",
+        "Journal of Plant Ecology",
+        "Ecology",
+        "Global Change Biology"
+      ],
+      "keywords": [
+        "Carbon cycling",
+        "Plant-soil interactions",
+        "Modeling and AI",
+        "soil organic carbon",
+        "mineral-associated",
+        "Climate change",
+        "Biodiversity",
+        "Ecosystem monitoring",
+        "drought",
+        "precipitation"
+      ],
+      "paperDois": [
+        "10.1111/nph.71860",
+        "10.1111/nph.71866",
+        "10.1093/jpe/rtag307",
+        "10.1002/ecy.70659",
+        "10.1111/gcb.71219"
+      ],
+      "warnings": [
+        "Journal of Ecology 第 1 页获取失败：The operation was aborted due to timeout",
+        "Nature Climate Change 第 1 页获取失败：The operation was aborted due to timeout",
+        "Functional Ecology 第 1 页获取失败：The operation was aborted due to timeout",
+        "Nature 第 4 页获取失败：The operation was aborted due to timeout",
+        "Science 第 1 页获取失败：The operation was aborted due to timeout",
+        "Nature Communications 第 4 页获取失败：The operation was aborted due to timeout",
+        "Nature Microbiology 第 1 页获取失败：The operation was aborted due to timeout",
+        "公开摘要页 10.1073/pnas.2624262123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2614874123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2623742123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2532582123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1038/s41467-026-80337-7 失败：HTTP 503 Backend is unhealthy",
+        "公开摘要页 10.1038/s41467-026-81136-w 失败：HTTP 503 Backend is unhealthy",
+        "公开摘要页 10.1038/s41467-026-80592-8 失败：HTTP 503 Backend is unhealthy",
+        "模型不可用：采用规则评分，摘要解读与深读未完成"
+      ]
+    },
     {
       "kind": "daily",
       "criteriaVersion": "ecology-topic-v1",
@@ -4613,6 +4670,73 @@
     {
       "kind": "weekly",
       "criteriaVersion": "ecology-topic-v1",
+      "searchText": "Logging type drives distinct community assembly mechanisms in tropical rainforests 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Soil ecology Biodiversity Modeling and AI carbon cycling community assembly tropical rainforest woody plants environmental filtering Dynamics of tree‐mediated methane fluxes by Ulmus americana and Salix nigra saplings exposed to short‐term flooding 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 methane emissions floods Ulmus americana black willow young trees methanotrophy methanogenic bacteria wood pH LOX4 links EXECUTER1 to JA biosynthesis to promote singlet oxygen‐mediated Alternaria alternata pathogenicity in Arabidopsis 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Tree mortality increases with temperature across elevation gradients of Neotropical mountain forests 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Modeling and AI Restoration and management precipitation tree mortality elevation gradient plant functional traits soil fertility 500-year forest fire history in Sweden reveals significant and nonmonotonic relationships to population density and precipitation 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Ecosystem monitoring Modeling and AI precipitation forest fire history fire frequency human population density summer precipitation Deep soil water as a dominant source for spruce water uptake in a subalpine forest: evidence from multiyear isotope data 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change drought precipitation Norway spruce tree water uptake deep soil water subalpine forest stable water isotopes Nitrogen addition strengthens aboveground biomass responses across an experimental precipitation gradient in a temperate desert steppe 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change Biodiversity precipitation nitrogen addition precipitation gradient aboveground biomass grassland productivity C3 and C4 plants Moderately labile phosphorus links grazing-induced soil phosphorus redistribution with plant phosphorus-acquisition strategies and productivity in a semiarid grassland 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Plant-soil interactions Modeling and AI soil phosphorus fractions grazing intensity phosphorus limitation phosphorus resorption efficiency mycorrhizal colonization root traits",
+      "reportId": "2026-W52",
+      "date": "2026-12-28",
+      "period": {
+        "from": "2026-12-21",
+        "to": "2026-12-27"
+      },
+      "generatedAt": "2026-12-28T06:15:23.787Z",
+      "paperCount": 8,
+      "title": "生态学高价值论文周报 · 2026-12-21 至 2026-12-27",
+      "path": "weekly/2026-W52.json",
+      "journals": [
+        "Journal of Plant Ecology",
+        "New Phytologist",
+        "Nature Communications",
+        "Proceedings of the National Academy of Sciences"
+      ],
+      "keywords": [
+        "Soil ecology",
+        "Biodiversity",
+        "Modeling and AI",
+        "carbon cycling",
+        "community assembly",
+        "tropical rainforest",
+        "woody plants",
+        "environmental filtering",
+        "methane emissions",
+        "floods",
+        "Ulmus americana",
+        "black willow",
+        "young trees",
+        "methanotrophy",
+        "methanogenic bacteria",
+        "wood pH",
+        "Climate change",
+        "Restoration and management",
+        "precipitation",
+        "tree mortality"
+      ],
+      "paperDois": [
+        "10.1093/jpe/rtag321",
+        "10.1111/nph.71868",
+        "10.1111/nph.71860",
+        "10.1038/s41467-026-80326-w",
+        "10.1073/pnas.2623742123",
+        "10.1111/nph.71873",
+        "10.1093/jpe/rtag314",
+        "10.1093/jpe/rtag310"
+      ],
+      "warnings": [
+        "Pedosphere 第 1 页获取失败：The operation was aborted due to timeout",
+        "Eco-Environment & Health 第 1 页获取失败：The operation was aborted due to timeout",
+        "Nature 第 1 页获取失败：The operation was aborted due to timeout",
+        "公开摘要页 10.1073/pnas.2623742123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2527985123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2619915123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2635738123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1038/s41467-026-80420-z 失败：HTTP 503 Backend is unhealthy",
+        "公开摘要页 10.1038/s41467-026-80614-5 失败：HTTP 503 Backend is unhealthy",
+        "公开摘要页 10.1038/s41559-026-03272-2 失败：HTTP 503 Backend is unhealthy",
+        "公开摘要页 10.1038/s41558-026-02843-2 失败：HTTP 503 Backend is unhealthy",
+        "模型不可用：采用规则评分，摘要解读与深读未完成"
+      ]
+    },
+    {
+      "kind": "weekly",
+      "criteriaVersion": "ecology-topic-v1",
       "searchText": "Asymmetric rhizosphere‐ and hyphosphere priming effects enhance native soil carbon retention under nitrogen addition 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Plant-soil interactions Soil ecology Modeling and AI decomposition soil carbon soil organic carbon Enhancing forest heterogeneity increases soil fungal diversity with variable responses among major functional groups 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Restoration and management deadwood soil fungal diversity forest structural heterogeneity dead wood canopy gaps gamma diversity alpha diversity Alterations of fungal and bacterial necromass after 15-year manipulative litter treatments in a temperate forest 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling litter soil carbon soil organic carbon necromass microbial necromass fungal necromass bacterial necromass Bacterial life history strategy regulates root-derived soil organic carbon formation across nine tree species 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Plant-soil interactions Soil ecology Biodiversity Modeling and AI soil organic carbon rhizodeposition bacterial community assembly Mature compost outperforms raw residues in alleviating saline‐alkali stress by driving soil carbon retention and the assembly of functional microbiomes 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Soil ecology Biodiversity Restoration and management Multi-omics and health decomposition soil carbon soil organic carbon Light and interception capacity shape ecosystem light use efficiency globally 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Modeling and AI carbon sequestration carbon cycle light interception leaf chlorophyll content canopy structure climate gradients TropiRAD: a database of tropical and subtropical root characteristics across disturbance contexts 贴近分解/森林土壤碳主线；包含干旱或水分变化信号。 Carbon cycling Climate change Plant-soil interactions Modeling and AI soil carbon drought Integrating Multi-Source Data with Machine Learning to Estimate Forest Aboveground Biomass Dynamics in Northeast China 贴近分解/森林土壤碳主线；包含干旱或水分变化信号。 Carbon cycling Ecosystem monitoring Modeling and AI Restoration and management decomposition moisture forest aboveground biomass biomass dynamics",
       "reportId": "2026-W51",
       "date": "2026-12-21",
@@ -5475,14 +5599,14 @@
       "kind": "monthly",
       "status": "provisional",
       "criteriaVersion": "ecology-topic-v1",
-      "searchText": "Asymmetric rhizosphere‐ and hyphosphere priming effects enhance native soil carbon retention under nitrogen addition 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Plant-soil interactions Soil ecology Modeling and AI decomposition soil carbon soil organic carbon Global change factors reshape the links between litter properties, decomposers and decomposition in mature oak forests 贴近分解/森林土壤碳主线；包含干旱或水分变化信号。 Carbon cycling Climate change Soil ecology litter decomposition carbon cycle drought precipitation carbon cycling moisture Enhancing forest heterogeneity increases soil fungal diversity with variable responses among major functional groups 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Restoration and management deadwood soil fungal diversity forest structural heterogeneity dead wood canopy gaps gamma diversity alpha diversity Plant Phenolic Trait Regimes Mediate Contrasting Peatland Carbon Responses to Drying 贴近分解/森林土壤碳主线；包含干旱或水分变化信号。 Carbon cycling Climate change Modeling and AI decomposition soil carbon drought drying peatland carbon Recalcitrant Litter Inputs Enhance Soil Carbon Loss by Altering Microbial Attributes During Woody Encroachment in Subtropical Forests 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Soil ecology Modeling and AI litter decomposition soil carbon soil organic carbon shrub encroachment Radiocarbon Evidence That Tree Mycorrhizal Type Modulates Mean Soil Carbon Age Across Depths but Not Organic Matter Fractions 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Plant-soil interactions decomposition soil carbon mineral-associated arbuscular mycorrhizal fungi ectomycorrhizal fungi carbon-14 Alterations of fungal and bacterial necromass after 15-year manipulative litter treatments in a temperate forest 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling litter soil carbon soil organic carbon necromass microbial necromass fungal necromass bacterial necromass Fine roots and fungal chemistry contribute synergistically to soil carbon accumulation in boreal forests 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Plant-soil interactions decomposition soil carbon necromass soil organic matter fine roots soil carbon stabilization Long‐Term Organic Substitution Drives Seasonal Divergence of Microbial Carbon Fixation Pathways and Metabolic Efficiency in Paddy Soils 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Carbon cycling Climate change Restoration and management Multi-omics and health soil carbon necromass mineral-associated Global experimental warming reveals divergent reorganization of soil organic carbon fractions driven by magnitude and duration 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Carbon cycling Climate change Modeling and AI soil carbon soil organic carbon mineral-associated experimental warming mineral-associated organic carbon",
+      "searchText": "Asymmetric rhizosphere‐ and hyphosphere priming effects enhance native soil carbon retention under nitrogen addition 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Plant-soil interactions Soil ecology Modeling and AI decomposition soil carbon soil organic carbon priming effect Global change factors reshape the links between litter properties, decomposers and decomposition in mature oak forests 贴近分解/森林土壤碳主线；包含干旱或水分变化信号。 Carbon cycling Climate change Soil ecology litter decomposition carbon cycle drought precipitation carbon cycling moisture Enhancing forest heterogeneity increases soil fungal diversity with variable responses among major functional groups 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Restoration and management deadwood soil fungal diversity forest structural heterogeneity dead wood canopy gaps gamma diversity alpha diversity Plant Phenolic Trait Regimes Mediate Contrasting Peatland Carbon Responses to Drying 贴近分解/森林土壤碳主线；包含干旱或水分变化信号。 Carbon cycling Climate change Modeling and AI decomposition soil carbon drought drying peatland carbon Recalcitrant Litter Inputs Enhance Soil Carbon Loss by Altering Microbial Attributes During Woody Encroachment in Subtropical Forests 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Soil ecology Modeling and AI litter decomposition soil carbon soil organic carbon shrub encroachment Fine roots and fungal chemistry contribute synergistically to soil carbon accumulation in boreal forests 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Plant-soil interactions decomposition soil carbon necromass soil organic matter fine roots soil carbon stabilization Solar Arrays Alter Grassland Soil Organic Carbon Fractions After 14 Years 贴近分解/森林土壤碳主线；包含干旱或水分变化信号。 Carbon cycling Climate change Plant-soil interactions Modeling and AI Restoration and management litter decomposition soil carbon soil organic carbon precipitation moisture Epiphytic tank bromeliads increase soil microbial activity by enriching throughfall with nutrients and bacteria 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Soil ecology Ecosystem monitoring Modeling and AI soil carbon throughfall soil bacterial communities nutrient enrichment Global experimental warming reveals divergent reorganization of soil organic carbon fractions driven by magnitude and duration 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Carbon cycling Climate change Modeling and AI soil carbon soil organic carbon mineral-associated experimental warming mineral-associated organic carbon Experimental insights into herbaceous community composition under grazing pressure: The role of functional strategies and transgenerational effects 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Restoration and management grazing herbaceous plant communities plant functional traits transgenerational effects maternal effects phenology plant-herbivore interactions",
       "reportId": "2026-12",
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "period": {
         "from": "2026-12-01",
-        "to": "2026-12-21"
+        "to": "2026-12-28"
       },
-      "generatedAt": "2026-12-21T05:22:45.612Z",
+      "generatedAt": "2026-12-28T06:22:38.257Z",
       "paperCount": 10,
       "title": "生态论文雷达月度精选 · 2026-12",
       "path": "monthly/2026-12.json",
@@ -5491,8 +5615,7 @@
         "Journal of Ecology",
         "Nature Communications",
         "Global Change Biology",
-        "Ecology Letters",
-        "Journal of Plant Ecology",
+        "Ecology",
         "Proceedings of the National Academy of Sciences"
       ],
       "keywords": [
@@ -5503,6 +5626,7 @@
         "decomposition",
         "soil carbon",
         "soil organic carbon",
+        "priming effect",
         "Climate change",
         "litter",
         "carbon cycle",
@@ -5514,8 +5638,7 @@
         "deadwood",
         "soil fungal diversity",
         "forest structural heterogeneity",
-        "dead wood",
-        "canopy gaps"
+        "dead wood"
       ],
       "paperDois": [
         "10.1111/1365-2435.70527",
@@ -5523,18 +5646,27 @@
         "10.1038/s41467-026-80478-9",
         "10.1111/gcb.71235",
         "10.1111/gcb.71228",
-        "10.1111/ele.70492",
-        "10.1093/jpe/rtag319",
         "10.1111/1365-2435.70517",
-        "10.1111/gcb.71215",
-        "10.1073/pnas.2624262123"
+        "10.1111/gcb.71253",
+        "10.1002/ecy.70657",
+        "10.1073/pnas.2624262123",
+        "10.1111/1365-2745.70527"
       ],
       "warnings": [
+        "Journal of Plant Ecology 第 1 页获取失败：The operation was aborted due to timeout",
+        "iMeta 第 1 页获取失败：The operation was aborted due to timeout",
+        "Ecology Letters 第 1 页获取失败：The operation was aborted due to timeout",
+        "Ecological Indicators 第 2 页获取失败：The operation was aborted due to timeout",
+        "Nature 第 1 页获取失败：The operation was aborted due to timeout",
+        "Science 第 2 页获取失败：The operation was aborted due to timeout",
         "Nature Communications 检索达到页数上限，覆盖不完整",
-        "公开摘要页 10.1126/sciadv.aej1024 失败：HTTP 403 Forbidden",
+        "Science Advances 第 2 页获取失败：The operation was aborted due to timeout",
+        "公开摘要页 10.1038/s41467-026-80386-y 失败：HTTP 503 Backend is unhealthy",
         "公开摘要页 10.1073/pnas.2624262123 失败：HTTP 403 Forbidden",
         "公开摘要页 10.1073/pnas.2614874123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2623742123 失败：HTTP 403 Forbidden",
         "公开摘要页 10.1073/pnas.2532582123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1038/s41467-026-80337-7 失败：HTTP 503 Backend is unhealthy",
         "模型不可用：采用规则评分，摘要解读与深读未完成",
         "模型不可用：深读及候选空白分析未完成"
       ]
