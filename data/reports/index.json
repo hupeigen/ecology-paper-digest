@@ -1,7 +1,53 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T07:04:20.138Z",
+  "updatedAt": "2026-12-30T06:08:46.251Z",
   "daily": [
+    {
+      "kind": "daily",
+      "criteriaVersion": "ecology-topic-v1",
+      "searchText": "Roots and hyphae contribute differently to soil organic carbon stabilization across aggregate fractions in an ectomycorrhizal‐dominated forest 贴近分解/森林土壤碳主线；干旱机制及亚热带迁移适用性需进一步核实。 Carbon cycling Plant-soil interactions soil organic carbon Global grassland biomass response to pulse versus press precipitation change is modulated by soil fertility 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Carbon cycling Climate change soil organic carbon drought precipitation Multi‐species invasion alters ecosystem multifunctionality with rising invasive plant richness and abundance 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Biodiversity Can Trichodesmium enhance iron bioavailability in the oceans? 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Modeling and AI Trait‐based insights into the mechanisms underlying temporal stability in European grasslands 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Biodiversity Modeling and AI",
+      "reportId": "2026-12-30",
+      "date": "2026-12-30",
+      "period": {
+        "from": "2026-12-01",
+        "to": "2026-12-30"
+      },
+      "generatedAt": "2026-12-30T06:08:46.251Z",
+      "paperCount": 5,
+      "title": "生态学高价值论文日报 · 2026-12-30",
+      "path": "daily/2026-12-30.json",
+      "journals": [
+        "Functional Ecology",
+        "Proceedings of the National Academy of Sciences",
+        "Journal of Ecology"
+      ],
+      "keywords": [
+        "Carbon cycling",
+        "Plant-soil interactions",
+        "soil organic carbon",
+        "Climate change",
+        "drought",
+        "precipitation",
+        "Biodiversity",
+        "Modeling and AI"
+      ],
+      "paperDois": [
+        "10.1111/1365-2435.70526",
+        "10.1073/pnas.2617724124",
+        "10.1111/1365-2745.70544",
+        "10.1073/pnas.2609899124",
+        "10.1111/1365-2745.70540"
+      ],
+      "warnings": [
+        "Nature Climate Change 第 1 页获取失败：The operation was aborted due to timeout",
+        "Nature 第 2 页获取失败：The operation was aborted due to timeout",
+        "公开摘要页 10.1126/sciadv.aej1024 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2624262123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2614874123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2625344123 失败：HTTP 403 Forbidden",
+        "模型不可用：采用规则评分，摘要解读与深读未完成"
+      ]
+    },
     {
       "kind": "daily",
       "criteriaVersion": "ecology-topic-v1",
