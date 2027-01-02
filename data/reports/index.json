@@ -1,7 +1,56 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T06:38:39.114Z",
+  "updatedAt": "2027-01-02T05:55:27.985Z",
   "daily": [
+    {
+      "kind": "daily",
+      "criteriaVersion": "ecology-topic-v1",
+      "searchText": "Shape-shifting amorphous spherules drive human pathological calcification 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Modeling and AI Microbial-derived carbon dominates topsoil mineral-associated organic carbon through distinct stabilization pathways in Tibetan alpine grasslands 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Carbon cycling Modeling and AI soil carbon necromass mineral-associated Disturbance increases soil microbiome functional redundancy but decreases capacity for insurance via winnowed environmental responsiveness 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Soil ecology Multi-omics and health Genome-wide association study reveals influence of cell-specific gene networks on soybean root system architecture 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change drought Forest thinning and wildfire do not increase surface-water diversions in California 跨方向方法参考；与森林分解及土壤碳主线的联系需核实。 Climate change drought",
+      "reportId": "2027-01-02",
+      "date": "2027-01-02",
+      "period": {
+        "from": "2026-12-04",
+        "to": "2027-01-02"
+      },
+      "generatedAt": "2027-01-02T05:55:27.985Z",
+      "paperCount": 5,
+      "title": "生态学高价值论文日报 · 2027-01-02",
+      "path": "daily/2027-01-02.json",
+      "journals": [
+        "Science Advances",
+        "Journal of Plant Ecology",
+        "Nature Communications"
+      ],
+      "keywords": [
+        "Modeling and AI",
+        "Carbon cycling",
+        "soil carbon",
+        "necromass",
+        "mineral-associated",
+        "Soil ecology",
+        "Multi-omics and health",
+        "Climate change",
+        "drought"
+      ],
+      "paperDois": [
+        "10.1126/sciadv.aei6270",
+        "10.1093/jpe/rtag325",
+        "10.1038/s41467-026-79487-5",
+        "10.1126/sciadv.aeg6802",
+        "10.1038/s41467-026-80391-1"
+      ],
+      "warnings": [
+        "Nature Communications 检索达到页数上限，覆盖不完整",
+        "公开摘要页 10.1126/sciadv.aej1024 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2614874123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aei6270 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2625344123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1073/pnas.2623742123 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aef1933 失败：HTTP 403 Forbidden",
+        "公开摘要页 10.1126/sciadv.aeg6802 失败：HTTP 403 Forbidden",
+        "模型不可用：采用规则评分，摘要解读与深读未完成"
+      ]
+    },
     {
       "kind": "daily",
       "criteriaVersion": "ecology-topic-v1",
